@@ -24,7 +24,7 @@ MonoBehaviour:
     ParentPath: Virtual Acoustics\Default Work Unit
     guid: e9da04ee1cef0049a9b1093fe0694842
     GuidInternal: 
-    m_lastTime: -8584231252905494008
+    m_lastTime: -8584046437822752325
     List: []
   AuxBusWwu:
   - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 16f0315577fc3b40b00198fe273d40fd
     GuidInternal: 
-    m_lastTime: -8584060537608961293
+    m_lastTime: -8584046437823300691
     List:
     - name: Ambience
       guid: 1d9f6902a2b8474e9ff56aa7c50d6507
@@ -248,7 +248,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: 2ecc49240eabef428ee0e6a84f20fca6
     GuidInternal: 
-    m_lastTime: -8584069896828308437
+    m_lastTime: -8584046437822797710
     List:
     - name: Master
       guid: befe477cb79b644e9a9c92a55dee212a
@@ -276,7 +276,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: d87f27d9e068ac4bbcdc4615d4645d88
     GuidInternal: 
-    m_lastTime: -8584065565771511004
+    m_lastTime: -8584046437823503452
     List:
     - name: JumpPad_Bounce
       guid: f2b1c2dd1ff204418aa5e2430facc300
@@ -292,9 +292,9 @@ MonoBehaviour:
         ObjectType: 3
         guid: f2b1c2dd1ff204418aa5e2430facc300
       Path: Events\Default Work Unit\JumpPad_Bounce
-      maxAttenuation: 50
-      maxDuration: 0
-      minDuration: 0
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Music
       guid: 5fc1cf6b922cac43b3c9e48e37d39a86
       id: 3991942870
@@ -327,8 +327,8 @@ MonoBehaviour:
         guid: fb5ccfcdd28eda4182ffa803c7027737
       Path: Events\Default Work Unit\Play_Ambience
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Play_SpatialAudio
       guid: 31b7980150817849ae6f798adc66844d
       id: 1887133776
@@ -343,9 +343,9 @@ MonoBehaviour:
         ObjectType: 3
         guid: 31b7980150817849ae6f798adc66844d
       Path: Events\Default Work Unit\Play_SpatialAudio
-      maxAttenuation: 50
-      maxDuration: 0
-      minDuration: 0
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Synth_Layer_1
       guid: 5b8dbed17545d946b5c639fbd10db104
       id: 2863702042
@@ -364,8 +364,8 @@ MonoBehaviour:
         guid: 5b8dbed17545d946b5c639fbd10db104
       Path: Events\Default Work Unit\Music\Play_Synth_Layer_1
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Player_Land
       guid: 34c8b5cd20405040b53115692e49893e
       id: 3629196698
@@ -381,8 +381,8 @@ MonoBehaviour:
         guid: 34c8b5cd20405040b53115692e49893e
       Path: Events\Default Work Unit\Player_Land
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Stop_Ambience
       guid: 2e2fd52e0ccbb44baf05c565dc3a21f6
       id: 2477713992
@@ -398,8 +398,8 @@ MonoBehaviour:
         guid: 2e2fd52e0ccbb44baf05c565dc3a21f6
       Path: Events\Default Work Unit\Stop_Ambience
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: ThunderShotA
       guid: 46408dbc195e1e439d96d39002e546fd
       id: 1902952110
@@ -435,8 +435,8 @@ MonoBehaviour:
         guid: 14f1a06eaca0904092a60651a876d8fc
       Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_Begin
       maxAttenuation: 0
-      maxDuration: 15.036521
-      minDuration: 15.036521
+      maxDuration: -1
+      minDuration: -1
     - name: ThunderShotA_End
       guid: e652fd80445a1d439fb76145adc76bdd
       id: 2119183764
@@ -455,8 +455,8 @@ MonoBehaviour:
         guid: e652fd80445a1d439fb76145adc76bdd
       Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_End
       maxAttenuation: 0
-      maxDuration: 2.8520834
-      minDuration: 2.8204167
+      maxDuration: -1
+      minDuration: -1
     - name: ThunderShotA_Interrupt
       guid: 5822ad374b1aaa40bdcf0eadd2765630
       id: 1763899454
@@ -475,8 +475,8 @@ MonoBehaviour:
         guid: 5822ad374b1aaa40bdcf0eadd2765630
       Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_Interrupt
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: ThunderShotB
       guid: 98d204a47be70d438119c9e6fc3ca30f
       id: 1902952109
@@ -512,8 +512,8 @@ MonoBehaviour:
         guid: 6024788ba62d22489aabf6af3a2d7a65
       Path: Events\Default Work Unit\ThunderShotB\ThunderShotB_Interrupt
       maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
+      maxDuration: -1
+      minDuration: -1
     - name: ThunderShotB_PlaySequence
       guid: cc249512c869d74e8d01bfd80c7ea451
       id: 2469054401
@@ -532,8 +532,8 @@ MonoBehaviour:
         guid: cc249512c869d74e8d01bfd80c7ea451
       Path: Events\Default Work Unit\ThunderShotB\ThunderShotB_PlaySequence
       maxAttenuation: 0
-      maxDuration: Infinity
-      minDuration: 2.8204167
+      maxDuration: -1
+      minDuration: -1
   RtpcWwu:
   - PhysicalPath: Game Parameters\Default Work Unit.wwu
     PathAndIcons:
@@ -546,7 +546,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: e0db7c5ce3c91346813b6ebf8e9f8768
     GuidInternal: 
-    m_lastTime: -8584115789480935662
+    m_lastTime: -8584046437823488269
     List:
     - name: JumpPadCounter
       guid: c09415bb21e3ce43ac8f133e124c707b
@@ -574,7 +574,7 @@ MonoBehaviour:
     ParentPath: States\Default Work Unit
     guid: 2db243edb19ba64e80eed61c71bb8f38
     GuidInternal: 
-    m_lastTime: -8584096069518716852
+    m_lastTime: -8584046437822780680
     List:
     - name: GameState
       guid: 866024cde39a164c98d4ce89fb5daabb
@@ -736,7 +736,7 @@ MonoBehaviour:
     ParentPath: Switches\Default Work Unit
     guid: fd6ad4931602e948bfa359f6ee9ba56e
     GuidInternal: 
-    m_lastTime: -8584231252905251805
+    m_lastTime: -8584046437822770677
     List: []
   TriggerWwu:
   - PhysicalPath: Triggers\Default Work Unit.wwu
@@ -750,7 +750,7 @@ MonoBehaviour:
     ParentPath: Triggers\Default Work Unit
     guid: ca742a43cf18c04084b65fb0f43da1aa
     GuidInternal: 
-    m_lastTime: -8584231252905659876
+    m_lastTime: -8584046437822760604
     List: []
   ExpandedFileSystemItemIds: 
   ExpandedWaapiItemIds: 02000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d000000130000001400000017000000290000002a0000002c000000
