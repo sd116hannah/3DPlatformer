@@ -8,6 +8,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     public int score = 0;
+    public int maxScore = 15;
 
     public TextMeshProUGUI scoreText;
 
@@ -33,8 +34,8 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        scoreText.text = score.ToString();
-        if (score > 10) OpenSceneWon();
+        scoreText.text = score.ToString() + " / " + maxScore;
+        if (score > maxScore) OpenSceneWon();
     }
 
     public void AddScore()
