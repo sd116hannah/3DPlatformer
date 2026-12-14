@@ -3,6 +3,10 @@ using UnityEngine;
 public class MovingTarget : Target
 {
     [Header("Movement")]
+
+    [Tooltip("If it moves foward/back or right/left")]
+    [SerializeField] private bool moveForwardBack = false;
+
     [Tooltip("How far it slides to each side")]
     [SerializeField] private float slideDistance = 2f;
 
@@ -23,6 +27,7 @@ public class MovingTarget : Target
     protected override void Move()
     {
         float offset = Mathf.Sin((Time.time + _timeOffset) * slideSpeed) * slideDistance;
-        transform.position = _startPosition + transform.right * offset;
+        Vector3 direction = moveForwardBack ? transform.forward : transform.right;
+        transform.position = _startPosition + direction * offset;
     }
 }
