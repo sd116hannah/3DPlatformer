@@ -30,6 +30,11 @@
 								<Sound Name="Wind_High" ID="{7070A699-6CDA-4600-AE38-E93A12402951}" ShortID="745419978">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -61,6 +66,11 @@
 								<Sound Name="Wind_Low" ID="{40C5BBA1-7396-471A-A280-F9655062C43B}" ShortID="218904368">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -92,6 +102,11 @@
 								<Sound Name="Wind_Med" ID="{E23F3E29-3208-47AF-96F4-69BFA441232D}" ShortID="351950203">
 									<PropertyList>
 										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-5</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -148,7 +163,7 @@
 								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-7</Value>
+										<Value>-18</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -185,6 +200,11 @@
 					<PropertyList>
 						<Property Name="Color" Type="int16" Value="19"/>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>5</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
@@ -217,6 +237,9 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_MovingPlatform" ID="{A5BF591D-8ED5-4353-9FD0-8E019101C07F}" WorkUnitID="{98E584A8-6B1E-4161-84A4-7322A1FB8466}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
 						</Reference>
@@ -412,6 +435,9 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_PaintballImpact" ID="{7897DF9A-FBE8-433A-AE22-DD34C335CB1E}" WorkUnitID="{98E584A8-6B1E-4161-84A4-7322A1FB8466}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
 						</Reference>
@@ -472,6 +498,9 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_TargetHit" ID="{030A5596-D062-4DD4-9105-A50AF0D6DE09}" WorkUnitID="{98E584A8-6B1E-4161-84A4-7322A1FB8466}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
 						</Reference>
@@ -532,6 +561,9 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_TargetSpawn" ID="{4578B8E3-DB99-4583-B5BF-0B58CCA47CB6}" WorkUnitID="{98E584A8-6B1E-4161-84A4-7322A1FB8466}"/>
+						</Reference>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
 						</Reference>
@@ -672,6 +704,11 @@
 					<PropertyList>
 						<Property Name="Color" Type="int16" Value="3"/>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>10</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">

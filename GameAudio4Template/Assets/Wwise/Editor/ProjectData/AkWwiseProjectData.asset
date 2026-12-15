@@ -276,7 +276,7 @@ MonoBehaviour:
     ParentPath: Events\Cool Tideway Game
     guid: ec0b7301b7d4384fac7eca010d2a047f
     GuidInternal: 
-    m_lastTime: -8584042735535625766
+    m_lastTime: -8584042310224653469
     List:
     - name: Play_Ambience_Wind
       guid: 203b2faf38e3ba44a1bd670b2d2e7de3
@@ -326,7 +326,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: c09667cc0a03714298609371c9c38d17
       Path: Events\Cool Tideway Game\Play_Moving_Platform
-      maxAttenuation: 0
+      maxAttenuation: 25
       maxDuration: 0
       minDuration: 0
     - name: Play_Music_Switch
@@ -459,7 +459,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: d87f27d9e068ac4bbcdc4615d4645d88
     GuidInternal: 
-    m_lastTime: -8584042735214078323
+    m_lastTime: -8584042310224643401
     List:
     - name: JumpPad_Bounce
       guid: f2b1c2dd1ff204418aa5e2430facc300
@@ -692,7 +692,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Cool Tideway Game
     guid: c823b7302fcc4649a224570a44b0ef39
     GuidInternal: 
-    m_lastTime: -8584042674384721403
+    m_lastTime: -8584042310224643401
     List:
     - name: PlayerSpeed
       guid: b4eccd2ad3169c4c817fcae04dfbb3ca
@@ -761,7 +761,7 @@ MonoBehaviour:
     ParentPath: States\Cool Tideway Game
     guid: 6d88c57095814e46913cf4ac75171126
     GuidInternal: 
-    m_lastTime: -8584042776938787375
+    m_lastTime: -8584042310224346591
     List:
     - name: Music
       guid: 46076187d526074cbd5db3007e8ae6bc
