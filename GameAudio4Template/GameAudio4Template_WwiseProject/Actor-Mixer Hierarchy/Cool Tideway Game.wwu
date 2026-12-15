@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{61042FF5-881E-4E77-A79F-E66EE4768503}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Cool Tideway Game" ID="{61042FF5-881E-4E77-A79F-E66EE4768503}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="Ambience" ID="{18EF9FA4-69EA-40CB-A557-5B847777EC8E}" ShortID="787411206">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<BlendContainer Name="Ambience_Wind" ID="{27C453A7-F1BE-47E9-9D7F-A8DC879F737E}" ShortID="477721392">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Wind_High" ID="{7070A699-6CDA-4600-AE38-E93A12402951}" ShortID="745419978">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wind_High" ID="{49962AFA-5D95-4F99-8090-09D6066C670F}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="1270.801"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.715546625178159"/>
+												<Property Name="LoopEnd" Type="Real64" Value="11.7688927228541"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wind_High.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="998075456"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wind_High" ID="{49962AFA-5D95-4F99-8090-09D6066C670F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Wind_Low" ID="{40C5BBA1-7396-471A-A280-F9655062C43B}" ShortID="218904368">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wind_Low" ID="{F5475F29-1F15-4DFF-BDDE-FBFE5CC7DFE1}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="1173.047"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.73978082460487"/>
+												<Property Name="LoopEnd" Type="Real64" Value="11.8620030680199"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wind_Low.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="339588708"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wind_Low" ID="{F5475F29-1F15-4DFF-BDDE-FBFE5CC7DFE1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Wind_Med" ID="{E23F3E29-3208-47AF-96F4-69BFA441232D}" ShortID="351950203">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wind_Med" ID="{6090D330-5E0E-479A-9657-E131C36B8B05}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="1368.555"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.880084084443725"/>
+												<Property Name="LoopEnd" Type="Real64" Value="11.6834352827704"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wind_Med.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="610641191"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wind_Med" ID="{6090D330-5E0E-479A-9657-E131C36B8B05}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<StateInfo>
+								<StateGroupList>
+									<StateGroupInfo>
+										<StateGroupRef Name="Wind" ID="{FBD0C40C-4C4F-4120-9A6C-5E1141639ED0}"/>
+									</StateGroupInfo>
+								</StateGroupList>
+								<CustomStateList>
+									<CustomState>
+										<StateRef Name="Wind_Med" ID="{60A18861-2255-4572-956A-A8F154E99086}"/>
+										<CustomState Name="" ID="{6399E2C0-E1B5-4AC0-A930-3980A019C0EE}" ShortID="675172829"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Wind_Low" ID="{37A01092-8C61-48B9-867C-1C26E1395022}"/>
+										<CustomState Name="" ID="{81E4572F-A440-43DA-9C9D-F5724C69C008}" ShortID="504527055"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Wind_High" ID="{869F342F-0E38-4F66-B149-D8DAD4676800}"/>
+										<CustomState Name="" ID="{2C9C639A-9CCE-4918-9EF5-FF9B1F10931D}" ShortID="1032974692"/>
+									</CustomState>
+								</CustomStateList>
+							</StateInfo>
+						</BlendContainer>
+						<Sound Name="Waves" ID="{7B75E5B5-4BA9-4771-ADA0-FFEF6A188F55}" ShortID="115462529">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Waves" ID="{57B76774-48DB-4B9A-A25D-821FA945F2F0}">
+									<PropertyList>
+										<Property Name="CrossfadeDuration" Type="Real64" Value="1778.904"/>
+										<Property Name="LoopBegin" Type="Real64" Value="1.04449401062198"/>
+										<Property Name="LoopEnd" Type="Real64" Value="16.9867710250248"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>Waves.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="185282377"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Waves" ID="{57B76774-48DB-4B9A-A25D-821FA945F2F0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+				<Sound Name="Collectible" ID="{05F667D3-99EE-4273-BA2B-1D849C87E890}" ShortID="759621855">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="19"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Collectible" ID="{AB1AD3F6-44BD-4684-B7A6-98B731E9A271}">
+							<PropertyList>
+								<Property Name="LoopEnd" Type="Real64" Value="0.943433148698097"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>Collectible.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="807909824"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Collectible" ID="{AB1AD3F6-44BD-4684-B7A6-98B731E9A271}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<BlendContainer Name="Moving Platform" ID="{B1F42BFF-7D3E-418C-9A06-0A322DE6BEE0}" ShortID="317091343">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="Low_Whooshes" ID="{E8C9771D-DAF9-4DB4-9A5B-0B3DDBEA441E}" ShortID="515169995">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Low_Whoosh_01" ID="{EE2F961C-5232-4286-8FE9-CCF579CD38AD}" ShortID="108260479">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Low_Whoosh_01" ID="{57B47CF8-A77A-4E46-902F-84F0E8A3A26A}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="164.878"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.117854736631434"/>
+												<Property Name="LoopEnd" Type="Real64" Value="2.6573437846317"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Low_Whoosh_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="593024384"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Low_Whoosh_01" ID="{57B47CF8-A77A-4E46-902F-84F0E8A3A26A}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Low_Whoosh_02" ID="{0B37AEF9-4295-4C4F-A798-3E3A59516340}" ShortID="106648379">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Low_Whoosh_02" ID="{0DDCA453-B380-44EB-B25F-E91DBA35DD75}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="180.736"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.122446477960009"/>
+												<Property Name="LoopEnd" Type="Real64" Value="2.56321305243466"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Low_Whoosh_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="650868239"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Low_Whoosh_02" ID="{0DDCA453-B380-44EB-B25F-E91DBA35DD75}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="Wood_Creaks" ID="{EB7283BB-7275-4725-B343-77F269701CB6}" ShortID="194433458">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Wood_Creak_01" ID="{731F0EDE-A08B-4BBF-8927-D7F996C0D781}" ShortID="904540132">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wood_Creak_01" ID="{10A6798F-12E5-4EBA-A28C-47AC2E549498}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="127.732"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.0926001502104126"/>
+												<Property Name="LoopEnd" Type="Real64" Value="2.66576198010537"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wood_Creak_01.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="240525359"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wood_Creak_01" ID="{10A6798F-12E5-4EBA-A28C-47AC2E549498}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Wood_Creak_02" ID="{FAE4916C-3E61-456B-83EB-0A0296114443}" ShortID="892070424">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wood_Creak_02" ID="{07E6AC65-B1A2-459B-BF61-A807E2651D44}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="127.732"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.0925151166808958"/>
+												<Property Name="LoopEnd" Type="Real64" Value="2.59314441371377"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wood_Creak_02.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="81120645"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wood_Creak_02" ID="{07E6AC65-B1A2-459B-BF61-A807E2651D44}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Wood_Creak_03" ID="{596BD4F1-CAAD-40CC-8E6F-04E7AF04EBD8}" ShortID="235280925">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Wood_Creak_03" ID="{26B6154E-42EF-4346-8210-06C87C32393D}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="127.732"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.0854149248743398"/>
+												<Property Name="LoopEnd" Type="Real64" Value="1.96662657186137"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Wood_Creak_03.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="670305687"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Wood_Creak_03" ID="{26B6154E-42EF-4346-8210-06C87C32393D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</BlendContainer>
+				<RandomSequenceContainer Name="Paintball Impact" ID="{BFBC146D-27C0-497B-8941-74233E783BB3}" ShortID="561254300">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="PaintballImpact_01" ID="{EA4D6B27-C50E-458C-8CBC-53B961565276}" ShortID="140099507">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="PaintballImpact_01" ID="{AF870D41-A72B-44E5-B501-DA717F96DED6}">
+									<Language>SFX</Language>
+									<AudioFile>PaintballImpact_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="418233594"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="PaintballImpact_01" ID="{AF870D41-A72B-44E5-B501-DA717F96DED6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="PaintballImpact_02" ID="{AF38E688-D3C4-47E0-9F51-F3909073944D}" ShortID="155946251">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="PaintballImpact_02" ID="{A4ADE378-3114-43AF-9E57-0A014B3B073B}">
+									<Language>SFX</Language>
+									<AudioFile>PaintballImpact_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="598481340"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="PaintballImpact_02" ID="{A4ADE378-3114-43AF-9E57-0A014B3B073B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Target Hit" ID="{82D5150D-4841-43C2-931A-1D3414AF176C}" ShortID="266606941">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="14"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="TargetHit_01" ID="{D4D48BEB-AB6C-4132-8DAB-FF0063658055}" ShortID="377534349">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="TargetHit_01" ID="{5512EAE4-6036-4A0B-B26E-2FD322C4E93F}">
+									<Language>SFX</Language>
+									<AudioFile>TargetHit_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="24894599"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="TargetHit_01" ID="{5512EAE4-6036-4A0B-B26E-2FD322C4E93F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="TargetHit_02" ID="{02247C57-AD76-494F-8511-C4E0DBD5D835}" ShortID="955433267">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="TargetHit_02" ID="{342692EE-8307-4724-82BB-E3C0EAF3A4A0}">
+									<Language>SFX</Language>
+									<AudioFile>TargetHit_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="425823059"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="TargetHit_02" ID="{342692EE-8307-4724-82BB-E3C0EAF3A4A0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Target Spawn" ID="{B5C35A16-2BDD-4D92-8355-630D1330E3B5}" ShortID="546519815">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="11"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="TargetSpawn_01" ID="{B3C50208-5CA7-45D0-8453-6E8DF25609BA}" ShortID="939836950">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="TargetSpawn_01" ID="{CFAEFE90-5DDA-4B04-9ADF-2ADA1EE0192A}">
+									<Language>SFX</Language>
+									<AudioFile>TargetSpawn_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="851754431"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="TargetSpawn_01" ID="{CFAEFE90-5DDA-4B04-9ADF-2ADA1EE0192A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="TargetSpawn_02" ID="{47F92A0D-DA59-4AB6-ADCB-8C845549141F}" ShortID="856961791">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="TargetSpawn_02" ID="{16698B54-BEF0-4747-A5BF-86E9F62AB761}">
+									<Language>SFX</Language>
+									<AudioFile>TargetSpawn_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="917687743"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="TargetSpawn_02" ID="{16698B54-BEF0-4747-A5BF-86E9F62AB761}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Weapon Fire" ID="{64715C04-AA9A-4F5E-907E-C02670931C30}" ShortID="498509315">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="21"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="WeaponFire_01" ID="{B3356899-D95F-4449-9FBE-25974CFA0637}" ShortID="87365452">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="WeaponFire_01" ID="{82733295-5407-4756-8CA1-F204116B2F15}">
+									<Language>SFX</Language>
+									<AudioFile>WeaponFire_01.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="624803891"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="WeaponFire_01" ID="{82733295-5407-4756-8CA1-F204116B2F15}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="WeaponFire_02" ID="{45AED245-D676-494E-BC77-81152CFD20EE}" ShortID="335563629">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="WeaponFire_02" ID="{33F818B4-D370-4D5C-9C9F-96305019DFA0}">
+									<Language>SFX</Language>
+									<AudioFile>WeaponFire_02.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="665063536"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="WeaponFire_02" ID="{33F818B4-D370-4D5C-9C9F-96305019DFA0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="WeaponFire_03" ID="{10EF3062-F851-4088-AB2B-189225A81CE6}" ShortID="138864747">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="WeaponFire_03" ID="{61964073-BEE2-48DA-9410-8C42F1F93BFD}">
+									<Language>SFX</Language>
+									<AudioFile>WeaponFire_03.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="761402382"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="WeaponFire_03" ID="{61964073-BEE2-48DA-9410-8C42F1F93BFD}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<Sound Name="UI Click" ID="{544984BC-23DB-4BCB-8818-5FCBBF794C68}" ShortID="538857984">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="3"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="UI_Click" ID="{6C88E7CF-3832-4751-8F7C-2A76B360D175}">
+							<Language>SFX</Language>
+							<AudioFile>UI_Click.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="772853528"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="UI_Click" ID="{6C88E7CF-3832-4751-8F7C-2A76B360D175}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

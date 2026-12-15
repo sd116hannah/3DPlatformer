@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="Cool Tideway Game" ID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_Music_Switch" ID="{F94A7185-45DC-42A4-A6E0-81CFB396B237}">
+					<ChildrenList>
+						<Action Name="" ID="{0DEC8734-AAA6-4B0A-8102-F7943F50953F}" ShortID="585778945">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Music Switch" ID="{FCB868EC-5270-48A1-9AFB-11301E20C593}" WorkUnitID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Target_Spawn" ID="{2250E88C-A567-4397-921A-67C3B0D7E4A3}">
+					<ChildrenList>
+						<Action Name="" ID="{ED501747-6EF3-4174-BDFA-1AA0B2D9667F}" ShortID="49790463">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Target Spawn" ID="{B5C35A16-2BDD-4D92-8355-630D1330E3B5}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Weapon_Fire" ID="{6C576CC4-EA28-4A44-8093-66649D780E6A}">
+					<ChildrenList>
+						<Action Name="" ID="{1470EA6B-43BD-40B0-A0D6-E528AEF25FCA}" ShortID="1037036708">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Weapon Fire" ID="{64715C04-AA9A-4F5E-907E-C02670931C30}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Target_Hit" ID="{D5CAEF81-DE1E-484A-8406-E273685F2352}">
+					<ChildrenList>
+						<Action Name="" ID="{2792E3ED-C6AE-424B-8B66-54439774901B}" ShortID="837637710">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Target Hit" ID="{82D5150D-4841-43C2-931A-1D3414AF176C}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_UI_Click" ID="{2AD23B40-8DEE-4A52-B742-FB1436C4D426}">
+					<ChildrenList>
+						<Action Name="" ID="{63B5306E-CE4C-445D-ADF6-5F26FE222C48}" ShortID="1026889869">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI Click" ID="{544984BC-23DB-4BCB-8818-5FCBBF794C68}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Moving_Platform" ID="{CC6796C0-030A-4271-9860-9371C9C38D17}">
+					<ChildrenList>
+						<Action Name="" ID="{70209D9E-A0AD-46FD-BBA1-8F18A8F6EC72}" ShortID="486288188">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Moving Platform" ID="{B1F42BFF-7D3E-418C-9A06-0A322DE6BEE0}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Collectible" ID="{BD9B7C9A-54D6-41E3-AB19-4D7DCCE5665D}">
+					<ChildrenList>
+						<Action Name="" ID="{DF4CD130-E673-4464-A1B2-EFFF61238692}" ShortID="253487089">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Collectible" ID="{05F667D3-99EE-4273-BA2B-1D849C87E890}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Paintball_Impact" ID="{2481AFD5-4ADC-450C-A805-3879218FEA71}">
+					<ChildrenList>
+						<Action Name="" ID="{70C9CFB6-9E47-4E8E-8CB2-1202F08854F0}" ShortID="903294257">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Paintball Impact" ID="{BFBC146D-27C0-497B-8941-74233E783BB3}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Ambience_Wind" ID="{AF2F3B20-E338-44BA-A1BD-670B2D2E7DE3}">
+					<PropertyList>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{26C4318D-97F7-4EE5-8BE2-273DEBCCCBF0}" ShortID="788891292">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ambience_Wind" ID="{27C453A7-F1BE-47E9-9D7F-A8DC879F737E}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Waves" ID="{5ECD2521-CA66-4338-BFD8-2A5A6075BF1D}">
+					<ChildrenList>
+						<Action Name="" ID="{BAADC69D-24E5-4798-B820-E94001B83BAF}" ShortID="682148849">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Waves" ID="{7B75E5B5-4BA9-4771-ADA0-FFEF6A188F55}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

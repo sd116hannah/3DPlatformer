@@ -2,6 +2,13 @@
 <WwiseDocument Type="WorkUnit" ID="{24C8ABE3-1901-4AA5-9028-FF00A7B5579B}" SchemaVersion="123">
 	<AudioObjects>
 		<WorkUnit Name="Default Work Unit" ID="{24C8ABE3-1901-4AA5-9028-FF00A7B5579B}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Inclusion" Type="bool">
+					<ValueList>
+						<Value>False</Value>
+					</ValueList>
+				</Property>
+			</PropertyList>
 			<ChildrenList>
 				<SwitchContainer Name="Ambience" ID="{099E165C-02CA-4568-9F92-D21152C7E526}" ShortID="845068222">
 					<PropertyList>

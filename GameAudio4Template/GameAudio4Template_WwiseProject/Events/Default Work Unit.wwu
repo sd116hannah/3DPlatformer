@@ -188,21 +188,6 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Folder Name="Music" ID="{6BCFC15F-2C92-43AC-B3C9-E48E37D39A86}" ShortID="988177892">
-					<ChildrenList>
-						<Event Name="Play_Synth_Layer_1" ID="{D1BE8D5B-4575-46D9-B5C6-39FBD10DB104}">
-							<ChildrenList>
-								<Action Name="" ID="{FC362146-61AA-49FB-8737-A886404AE9AA}" ShortID="602619665">
-									<ReferenceList>
-										<Reference Name="Target">
-											<ObjectRef Name="Music Playlist" ID="{773E60B4-4FA0-4FE7-874A-F5C8E509134F}" WorkUnitID="{CD1B58A5-770D-43F9-B47C-A0FF2D8B9F86}"/>
-										</Reference>
-									</ReferenceList>
-								</Action>
-							</ChildrenList>
-						</Event>
-					</ChildrenList>
-				</Folder>
 				<Event Name="Play_SpatialAudio" ID="{0198B731-8150-4978-AE6F-798ADC66844D}">
 					<ChildrenList>
 						<Action Name="" ID="{07F460FB-F084-4758-AAB5-0FE46BAB96AE}" ShortID="496951537">

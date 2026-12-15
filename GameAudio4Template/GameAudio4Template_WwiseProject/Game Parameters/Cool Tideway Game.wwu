@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{30B723C8-CC2F-4946-A224-570A44B0EF39}" SchemaVersion="123">
+	<GameParameters>
+		<WorkUnit Name="Cool Tideway Game" ID="{30B723C8-CC2F-4946-A224-570A44B0EF39}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="PlayerSpeed" ID="{2ACDECB4-16D3-4C9C-817F-CAE04DFBB3CA}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="5"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Score" ID="{56292324-2AF3-4B0D-AECC-3CE67E0F104A}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="15"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

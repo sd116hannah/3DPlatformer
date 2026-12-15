@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{70C5886D-8195-464E-913C-F4AC75171126}" SchemaVersion="123">
+	<States>
+		<WorkUnit Name="Cool Tideway Game" ID="{70C5886D-8195-464E-913C-F4AC75171126}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="Wind" ID="{FBD0C40C-4C4F-4120-9A6C-5E1141639ED0}">
+					<ChildrenList>
+						<State Name="None" ID="{8AD5DC28-5D20-4966-B721-9FAEB791E74F}"/>
+						<State Name="Wind_Low" ID="{37A01092-8C61-48B9-867C-1C26E1395022}"/>
+						<State Name="Wind_Med" ID="{60A18861-2255-4572-956A-A8F154E99086}"/>
+						<State Name="Wind_High" ID="{869F342F-0E38-4F66-B149-D8DAD4676800}"/>
+					</ChildrenList>
+				</StateGroup>
+				<StateGroup Name="Music" ID="{87610746-26D5-4C07-BD5D-B3007E8AE6BC}">
+					<ChildrenList>
+						<State Name="None" ID="{57678D97-5352-428E-B2BC-A3A6386FD6C2}"/>
+						<State Name="Music_Platform1" ID="{37EDCD98-8608-4286-8D35-4695C329B9BA}"/>
+						<State Name="Music_Platform2" ID="{8AA69E4C-49D7-4ACA-A90D-E84C000933BE}"/>
+						<State Name="Music_Platform3" ID="{43554697-4D52-457E-B584-1DD6F3142FBE}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>
