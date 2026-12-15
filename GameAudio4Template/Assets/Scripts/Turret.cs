@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class Turret : MonoBehaviour
 {
+    public AK.Wwise.Event PaintballImapct;
+    public AK.Wwise.Event PaintballTargetHit;
+
     public EnemyShooter enemyShooter;
     public int damageToTurret = 50;
 
@@ -10,6 +13,9 @@ public class Turret : MonoBehaviour
         if (hit.gameObject.tag == "Paintball")
         {
             DealDamageToTurret(hit.collider);
+            
+            PaintballImapct.Post(gameObject);
+            PaintballTargetHit.Post(gameObject);
         }
     }
 

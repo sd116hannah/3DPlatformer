@@ -45,7 +45,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damageToPlayer: 1
-  destroyOnCollision: 0
   shotInterval: 10
   projectilePrefab: {fileID: 7877367891348422052, guid: 5b87909844eed2243877fab85b906149, type: 3}
   projectileSpeed: 20
@@ -312,5 +311,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f758539236e2c504294b5bcdcc853913, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  PaintballImapct:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 6aeb8441d4e8d9843870db7c2460f607, type: 2}
+  PaintballTargetHit:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 51a775b91242c2549ab30187e2d5001e, type: 2}
   enemyShooter: {fileID: 5864704132784110786}
   damageToTurret: 100

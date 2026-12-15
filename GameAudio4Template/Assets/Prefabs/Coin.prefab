@@ -59,6 +59,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a08ccfaaebc9bf4a8518c6b9d175de7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  CoinCollectible:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: db36532a89671ba4a93add2b91a9cae9, type: 2}
 --- !u!65 &327021667673677591
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class MovingTarget : Target
 {
+    public AK.Wwise.Event MovingPlatform;
+
     [Header("Movement")]
 
     [Tooltip("If it moves foward/back or right/left")]
@@ -15,6 +17,10 @@ public class MovingTarget : Target
 
     private Vector3 _startPosition;
     private float _timeOffset;
+
+    public void Start() {
+        MovingPlatform.Post(gameObject);
+    }
 
     protected override void Awake()
     {
