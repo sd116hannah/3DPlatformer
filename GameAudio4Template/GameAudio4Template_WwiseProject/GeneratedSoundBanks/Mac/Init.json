@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{E76EE425-E05A-AE9B-3994-087CFA0182DD}",
+    "Hash": "{489C566B-5C06-486B-DC4D-CF4B2C3F5CED}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -163,6 +163,70 @@
       ]
      },
      {
+      "Id": "1537061107",
+      "Name": "Wind",
+      "ObjectPath": "\\States\\Cool Tideway Game\\Wind",
+      "GUID": "{FBD0C40C-4C4F-4120-9A6C-5E1141639ED0}",
+      "States": [
+       {
+        "Id": "190635784",
+        "Name": "Wind_Low",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Wind\\Wind_Low",
+        "GUID": "{37A01092-8C61-48B9-867C-1C26E1395022}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Wind\\None",
+        "GUID": "{8AD5DC28-5D20-4966-B721-9FAEB791E74F}"
+       },
+       {
+        "Id": "828332428",
+        "Name": "Wind_Med",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Wind\\Wind_Med",
+        "GUID": "{60A18861-2255-4572-956A-A8F154E99086}"
+       },
+       {
+        "Id": "922016958",
+        "Name": "Wind_High",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Wind\\Wind_High",
+        "GUID": "{869F342F-0E38-4F66-B149-D8DAD4676800}"
+       }
+      ]
+     },
+     {
+      "Id": "3991942870",
+      "Name": "Music",
+      "ObjectPath": "\\States\\Cool Tideway Game\\Music",
+      "GUID": "{87610746-26D5-4C07-BD5D-B3007E8AE6BC}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\None",
+        "GUID": "{57678D97-5352-428E-B2BC-A3A6386FD6C2}"
+       },
+       {
+        "Id": "1989136617",
+        "Name": "Music_Platform1",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform1",
+        "GUID": "{37EDCD98-8608-4286-8D35-4695C329B9BA}"
+       },
+       {
+        "Id": "1989136618",
+        "Name": "Music_Platform2",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform2",
+        "GUID": "{8AA69E4C-49D7-4ACA-A90D-E84C000933BE}"
+       },
+       {
+        "Id": "1989136619",
+        "Name": "Music_Platform3",
+        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform3",
+        "GUID": "{43554697-4D52-457E-B584-1DD6F3142FBE}"
+       }
+      ]
+     },
+     {
       "Id": "4091656514",
       "Name": "GameState",
       "ObjectPath": "\\States\\Default Work Unit\\GameState",
@@ -191,6 +255,6 @@
     ]
    }
   ],
-  "FileHash": "{192F6C00-3183-B3F5-98B5-B4B4E42F1BF4}"
+  "FileHash": "{76EF3DE5-2D3E-9101-7E6A-612793424DFD}"
  }
 }

@@ -15,8 +15,17 @@ namespace AK
     {
         static const AkUniqueID JUMPPAD_BOUNCE = 155015579U;
         static const AkUniqueID PLAY_AMBIENCE = 278617630U;
+        static const AkUniqueID PLAY_AMBIENCE_WIND = 1913801107U;
+        static const AkUniqueID PLAY_COLLECTIBLE = 661747096U;
+        static const AkUniqueID PLAY_MOVING_PLATFORM = 2794454978U;
+        static const AkUniqueID PLAY_MUSIC_SWITCH = 1228139402U;
+        static const AkUniqueID PLAY_PAINTBALL_IMPACT = 4268542554U;
         static const AkUniqueID PLAY_SPATIALAUDIO = 1887133776U;
-        static const AkUniqueID PLAY_SYNTH_LAYER_1 = 2863702042U;
+        static const AkUniqueID PLAY_TARGET_HIT = 2284489407U;
+        static const AkUniqueID PLAY_TARGET_SPAWN = 1211571053U;
+        static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
+        static const AkUniqueID PLAY_WAVES = 374167564U;
+        static const AkUniqueID PLAY_WEAPON_FIRE = 3377106957U;
         static const AkUniqueID PLAYER_LAND = 3629196698U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID THUNDERSHOTA_BEGIN = 1553148048U;
@@ -52,6 +61,32 @@ namespace AK
                 static const AkUniqueID VOID = 3370470011U;
             } // namespace STATE
         } // namespace LOCATION
+
+        namespace MUSIC
+        {
+            static const AkUniqueID GROUP = 3991942870U;
+
+            namespace STATE
+            {
+                static const AkUniqueID MUSIC_PLATFORM1 = 1989136617U;
+                static const AkUniqueID MUSIC_PLATFORM2 = 1989136618U;
+                static const AkUniqueID MUSIC_PLATFORM3 = 1989136619U;
+                static const AkUniqueID NONE = 748895195U;
+            } // namespace STATE
+        } // namespace MUSIC
+
+        namespace WIND
+        {
+            static const AkUniqueID GROUP = 1537061107U;
+
+            namespace STATE
+            {
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID WIND_HIGH = 922016958U;
+                static const AkUniqueID WIND_LOW = 190635784U;
+                static const AkUniqueID WIND_MED = 828332428U;
+            } // namespace STATE
+        } // namespace WIND
 
     } // namespace STATES
 

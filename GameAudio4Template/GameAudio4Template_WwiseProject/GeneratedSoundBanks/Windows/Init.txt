@@ -1,5 +1,7 @@
 State Group	ID	Name			Wwise Object Path	Notes
 	1176052424	Location			\Default Work Unit\Location	
+	1537061107	Wind			\Cool Tideway Game\Wind	
+	3991942870	Music			\Cool Tideway Game\Music	
 	4091656514	GameState			\Default Work Unit\GameState	
 
 State	ID	Name	State Group			Notes
@@ -7,6 +9,14 @@ State	ID	Name	State Group			Notes
 	748895195	None	Location			
 	3370470011	Void	Location			
 	4122393694	Cave	Location			
+	190635784	Wind_Low	Wind			
+	748895195	None	Wind			
+	828332428	Wind_Med	Wind			
+	922016958	Wind_High	Wind			
+	748895195	None	Music			
+	1989136617	Music_Platform1	Music			
+	1989136618	Music_Platform2	Music			
+	1989136619	Music_Platform3	Music			
 	89505537	Gameplay	GameState			
 	319258907	Paused	GameState			
 	748895195	None	GameState			
