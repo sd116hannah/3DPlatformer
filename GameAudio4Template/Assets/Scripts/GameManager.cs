@@ -11,6 +11,9 @@ public class GameManager : MonoBehaviour
     public int maxScore = 15;
 
     public TextMeshProUGUI scoreText;
+    
+    public Health playerHealth;
+    public TextMeshProUGUI healthText;
 
     private void Awake()
     {
@@ -21,8 +24,6 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
-
-        DontDestroyOnLoad(gameObject);
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -34,8 +35,10 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        scoreText.text = score.ToString() + " / " + maxScore;
-        if (score > maxScore) OpenSceneWon();
+        scoreText.text = "Coins: " + score.ToString() + " / " + maxScore;
+        if (score >= maxScore) OpenSceneWon();
+
+        healthText.text = "Health: " + playerHealth.currentHealth.ToString() + " / " + playerHealth.maxHealth.ToString();
     }
 
     public void AddScore()
@@ -53,7 +56,7 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene("GameWon");
     }
 
-    public void LoadMainMenu()
+    public void Reset()
     {
         SceneManager.LoadScene("MainMenu");
     }
