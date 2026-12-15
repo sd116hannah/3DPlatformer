@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8388896661023080433}
   - component: {fileID: 8664199978320126733}
+  - component: {fileID: 7212035965981426447}
+  - component: {fileID: 327021667673677591}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Untagged
@@ -25,9 +27,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6634005892720846644}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 22.015041, y: -4.9657726, z: -12.050341}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2801557137389475975}
@@ -45,6 +47,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa0f0b0e7dacf344abcd7dd94a5c0acd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &7212035965981426447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6634005892720846644}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a08ccfaaebc9bf4a8518c6b9d175de7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!65 &327021667673677591
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6634005892720846644}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.18680494, y: 0.17926724, z: 0.14669433}
+  m_Center: {x: 0.0012170151, y: -0.0011000559, z: 0.0073358007}
 --- !u!1001 &2408185701694848876
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -53,6 +88,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8388896661023080433}
     m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2f398523d53b80c44bc7ec2dd6b4eae6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2f398523d53b80c44bc7ec2dd6b4eae6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2f398523d53b80c44bc7ec2dd6b4eae6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2f398523d53b80c44bc7ec2dd6b4eae6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
