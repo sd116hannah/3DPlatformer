@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{489C566B-5C06-486B-DC4D-CF4B2C3F5CED}",
+    "Hash": "{21AAA31C-3B5A-6F44-1AC2-9DA6C48EB064}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -122,6 +122,18 @@
      }
     ],
     "GameParameters": [
+     {
+      "Id": "1493153371",
+      "Name": "PlayerSpeed",
+      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\PlayerSpeed",
+      "GUID": "{2ACDECB4-16D3-4C9C-817F-CAE04DFBB3CA}"
+     },
+     {
+      "Id": "2398231425",
+      "Name": "Score",
+      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\Score",
+      "GUID": "{56292324-2AF3-4B0D-AECC-3CE67E0F104A}"
+     },
      {
       "Id": "3254916944",
       "Name": "JumpPadCounter",
@@ -255,6 +267,6 @@
     ]
    }
   ],
-  "FileHash": "{76EF3DE5-2D3E-9101-7E6A-612793424DFD}"
+  "FileHash": "{A6E4CAFF-E184-1AEF-E5D5-C1CFD9685739}"
  }
 }

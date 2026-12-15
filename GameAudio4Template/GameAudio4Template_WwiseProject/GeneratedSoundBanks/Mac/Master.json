@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{4973BF10-047B-B461-2E41-A146330EC8E9}",
+    "Hash": "{AB170853-9EDD-76CC-5B78-BD9E51E257F7}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -237,6 +237,7 @@
       "Name": "Play_Moving_Platform",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Moving_Platform",
       "GUID": "{CC6796C0-030A-4271-9860-9371C9C38D17}",
+      "MaxAttenuation": "25",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -513,6 +514,6 @@
     ]
    }
   ],
-  "FileHash": "{310AC0EE-29A3-6D54-9052-7EF3E50CF321}"
+  "FileHash": "{ED88FBDD-9BEE-5024-25D5-8EBD946ABF2B}"
  }
 }

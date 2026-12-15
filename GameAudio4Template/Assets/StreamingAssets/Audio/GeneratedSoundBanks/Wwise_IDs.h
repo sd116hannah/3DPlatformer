@@ -93,6 +93,8 @@ namespace AK
     namespace GAME_PARAMETERS
     {
         static const AkUniqueID JUMPPADCOUNTER = 3254916944U;
+        static const AkUniqueID PLAYERSPEED = 1493153371U;
+        static const AkUniqueID SCORE = 2398231425U;
     } // namespace GAME_PARAMETERS
 
     namespace BANKS

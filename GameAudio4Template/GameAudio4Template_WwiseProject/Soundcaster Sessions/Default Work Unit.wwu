@@ -36,6 +36,9 @@
 					</ModuleList>
 					<RTPCValueList ShowAll="true"/>
 					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="None" ID="{8AD5DC28-5D20-4966-B721-9FAEB791E74F}"/>
+						<CurrentStateRef Name="Cave" ID="{02955D78-A14F-498D-BC4E-B02A393B3464}"/>
+						<CurrentStateRef Name="None" ID="{57678D97-5352-428E-B2BC-A3A6386FD6C2}"/>
 						<CurrentStateRef Name="None" ID="{7F3636C7-3836-4F3B-8519-36EDD6356536}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true"/>
