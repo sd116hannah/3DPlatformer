@@ -4,7 +4,6 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-
     public static GameManager Instance { get; private set; }
 
     public int score = 0;
@@ -15,6 +14,8 @@ public class GameManager : MonoBehaviour
     public Health playerHealth;
     public TextMeshProUGUI healthText;
 
+    public AK.Wwise.RTPC Score;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -24,12 +25,6 @@ public class GameManager : MonoBehaviour
         }
 
         Instance = this;
-    }
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
     }
 
     // Update is called once per frame
@@ -44,6 +39,7 @@ public class GameManager : MonoBehaviour
     public void AddScore()
     {
         score++; // score = score + 1
+        Score.SetGlobalValue(score);
     }
 
     public void OpenSceneLose()

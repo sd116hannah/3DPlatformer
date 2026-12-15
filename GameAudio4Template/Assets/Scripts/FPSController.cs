@@ -15,6 +15,8 @@ public class FPSController : MonoBehaviour
     public float mouseSensitivity = 2f;
     public float maxLookAngle = 80f;
 
+    public AK.Wwise.RTPC PlayerSpeed;
+
     private void Start()
     {
         _rb = GetComponent<Rigidbody>();
@@ -62,6 +64,8 @@ public class FPSController : MonoBehaviour
         targetVelocity.y = _rb.linearVelocity.y;
 
         _rb.linearVelocity = targetVelocity;
+
+        PlayerSpeed.SetValue(gameObject, _rb.linearVelocity.magnitude);
     }
 
     private void OnCollisionStay(Collision collision)
