@@ -1,12 +1,34 @@
+using System.Collections;
 using UnityEngine;
 
 public class StalkTarget : Target
 {
+    public AK.Wwise.Event StalkerSpawn;
+
     [Header("Stalk Settings")]
     [SerializeField] private Transform player;
     [SerializeField] private float stalkSpeed = 2f;
     [SerializeField] private float stopDistance = 2f;
     [SerializeField] private float startDistance = 10f;
+    [SerializeField] private float spawnDelay = 0f;
+
+    public GameObject Robot;
+    public GameObject DamageCollider;
+
+    public void Start()
+    {
+        Robot.SetActive(false);
+        DamageCollider.SetActive(false);
+        StartCoroutine(Spawn());
+    }
+
+    private IEnumerator Spawn()
+    {
+        yield return new WaitForSeconds(spawnDelay);
+        Robot.SetActive(true);
+        DamageCollider.SetActive(true);
+        StalkerSpawn.Post(gameObject);
+    }
 
     protected override void Move()
     {

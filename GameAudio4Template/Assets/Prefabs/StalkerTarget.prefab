@@ -9,8 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7679730137008497648}
-  - component: {fileID: 4183385676563064416}
-  - component: {fileID: 5518947559871875217}
   - component: {fileID: 33520960637509919}
   - component: {fileID: 1753856547236033929}
   - component: {fileID: 9210727074226935117}
@@ -38,59 +36,6 @@ Transform:
   - {fileID: 1868405949572565274}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
---- !u!33 &4183385676563064416
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 948737471847808182}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!23 &5518947559871875217
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 948737471847808182}
-  m_Enabled: 0
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: e9dd8ba8989d70240a7edbd3da7a06da, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &33520960637509919
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -109,10 +54,17 @@ MonoBehaviour:
   onDown:
     m_PersistentCalls:
       m_Calls: []
+  StalkerSpawn:
+    idInternal: 0
+    valueGuidInternal: 
+    WwiseObjectReference: {fileID: 11400000, guid: 42c12f5dedaba4c47a5378c9989eff07, type: 2}
   player: {fileID: 0}
   stalkSpeed: 0.75
   stopDistance: 0.3
   startDistance: 5
+  spawnDelay: 0
+  Robot: {fileID: 8138429538799228983}
+  DamageCollider: {fileID: 5567554393158463065}
 --- !u!114 &1753856547236033929
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -288,5 +240,10 @@ PrefabInstance:
 --- !u!4 &3443051360730559939 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3934137627619631584, guid: c9fb29316a0eb7445aae72dd7d382c3c, type: 3}
+  m_PrefabInstance: {fileID: 1824223572202165283}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8138429538799228983 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7611491459353381908, guid: c9fb29316a0eb7445aae72dd7d382c3c, type: 3}
   m_PrefabInstance: {fileID: 1824223572202165283}
   m_PrefabAsset: {fileID: 0}
