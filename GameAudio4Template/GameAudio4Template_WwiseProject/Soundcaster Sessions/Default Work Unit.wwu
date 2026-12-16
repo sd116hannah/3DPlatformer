@@ -6,11 +6,11 @@
 				<SoundcasterSession Name="Test" ID="{0A7C0602-83BE-4FAD-B395-5DB491E2AB28}">
 					<ModuleList>
 						<Module>
-							<ObjectRef Name="ThunderShotA_Begin" ID="{6EA0F114-A0AC-4090-92A6-0651A876D8FC}" WorkUnitID="{D9277FD8-68E0-4BAC-BCDC-4615D4645D88}"/>
+							<ObjectRef Name="ThunderShotA_Begin" ID="{6EA0F114-A0AC-4090-92A6-0651A876D8FC}" WorkUnitID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}"/>
 							<Position X="0" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="ThunderShotA_End" ID="{80FD52E6-5A44-431D-9FB7-6145ADC76BDD}" WorkUnitID="{D9277FD8-68E0-4BAC-BCDC-4615D4645D88}"/>
+							<ObjectRef Name="ThunderShotA_End" ID="{80FD52E6-5A44-431D-9FB7-6145ADC76BDD}" WorkUnitID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}"/>
 							<Position X="0" Y="1"/>
 						</Module>
 						<Module>
@@ -18,7 +18,7 @@
 							<Position X="0" Y="3"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="ThunderShotA_Interrupt" ID="{37AD2258-1A4B-40AA-BDCF-0EADD2765630}" WorkUnitID="{D9277FD8-68E0-4BAC-BCDC-4615D4645D88}"/>
+							<ObjectRef Name="ThunderShotA_Interrupt" ID="{37AD2258-1A4B-40AA-BDCF-0EADD2765630}" WorkUnitID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}"/>
 							<Position X="1" Y="1"/>
 						</Module>
 						<Module>
@@ -26,11 +26,11 @@
 							<Position X="1" Y="3"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="ThunderShotB_PlaySequence" ID="{129524CC-69C8-4ED7-8D01-BFD80C7EA451}" WorkUnitID="{D9277FD8-68E0-4BAC-BCDC-4615D4645D88}"/>
+							<ObjectRef Name="ThunderShotB_PlaySequence" ID="{129524CC-69C8-4ED7-8D01-BFD80C7EA451}" WorkUnitID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}"/>
 							<Position X="2" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="ThunderShotB_Interrupt" ID="{8B782460-2DA6-4822-9AAB-F6AF3A2D7A65}" WorkUnitID="{D9277FD8-68E0-4BAC-BCDC-4615D4645D88}"/>
+							<ObjectRef Name="ThunderShotB_Interrupt" ID="{8B782460-2DA6-4822-9AAB-F6AF3A2D7A65}" WorkUnitID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}"/>
 							<Position X="3" Y="1"/>
 						</Module>
 					</ModuleList>
@@ -38,7 +38,6 @@
 					<CurrentStateList ShowAll="true">
 						<CurrentStateRef Name="None" ID="{8AD5DC28-5D20-4966-B721-9FAEB791E74F}"/>
 						<CurrentStateRef Name="Cave" ID="{02955D78-A14F-498D-BC4E-B02A393B3464}"/>
-						<CurrentStateRef Name="None" ID="{57678D97-5352-428E-B2BC-A3A6386FD6C2}"/>
 						<CurrentStateRef Name="None" ID="{7F3636C7-3836-4F3B-8519-36EDD6356536}"/>
 					</CurrentStateList>
 					<CurrentSwitchList ShowAll="true"/>

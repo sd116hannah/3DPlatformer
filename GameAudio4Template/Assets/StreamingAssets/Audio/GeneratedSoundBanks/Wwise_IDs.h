@@ -25,7 +25,6 @@ namespace AK
         static const AkUniqueID PLAY_TARGET_SPAWN = 1211571053U;
         static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
         static const AkUniqueID PLAY_WAVES = 374167564U;
-        static const AkUniqueID PLAY_WEAPON_FIRE = 3377106957U;
         static const AkUniqueID PLAYER_LAND = 3629196698U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID THUNDERSHOTA_BEGIN = 1553148048U;
@@ -62,19 +61,6 @@ namespace AK
             } // namespace STATE
         } // namespace LOCATION
 
-        namespace MUSIC
-        {
-            static const AkUniqueID GROUP = 3991942870U;
-
-            namespace STATE
-            {
-                static const AkUniqueID MUSIC_PLATFORM1 = 1989136617U;
-                static const AkUniqueID MUSIC_PLATFORM2 = 1989136618U;
-                static const AkUniqueID MUSIC_PLATFORM3 = 1989136619U;
-                static const AkUniqueID NONE = 748895195U;
-            } // namespace STATE
-        } // namespace MUSIC
-
         namespace WIND
         {
             static const AkUniqueID GROUP = 1537061107U;
@@ -90,11 +76,28 @@ namespace AK
 
     } // namespace STATES
 
+    namespace SWITCHES
+    {
+        namespace MUSIC_SWITCH
+        {
+            static const AkUniqueID GROUP = 2724869341U;
+
+            namespace SWITCH
+            {
+                static const AkUniqueID MUSIC_PLATFORM1 = 1989136617U;
+                static const AkUniqueID MUSIC_PLATFORM2 = 1989136618U;
+                static const AkUniqueID MUSIC_PLATFORM3 = 1989136619U;
+            } // namespace SWITCH
+        } // namespace MUSIC_SWITCH
+
+    } // namespace SWITCHES
+
     namespace GAME_PARAMETERS
     {
         static const AkUniqueID JUMPPADCOUNTER = 3254916944U;
         static const AkUniqueID PLAYERSPEED = 1493153371U;
         static const AkUniqueID SCORE = 2398231425U;
+        static const AkUniqueID WIND_INTENSITY = 855296609U;
     } // namespace GAME_PARAMETERS
 
     namespace BANKS
@@ -110,11 +113,15 @@ namespace AK
         static const AkUniqueID MUSIC = 3991942870U;
         static const AkUniqueID MUSIC_GAMEPLAY = 620878633U;
         static const AkUniqueID MUSIC_MENU = 1598298728U;
+        static const AkUniqueID PAINTBALL_IMPACT = 3075635753U;
         static const AkUniqueID SFX = 393239870U;
+        static const AkUniqueID SFX_COLLECTIBLE = 2699936517U;
         static const AkUniqueID SFX_ENEMIES = 2624074123U;
+        static const AkUniqueID SFX_MOVINGPLATFORM = 1850590370U;
         static const AkUniqueID SFX_PLAYER = 217780010U;
+        static const AkUniqueID SFX_TARGET = 3050876598U;
+        static const AkUniqueID SFX_WEAPON = 3041765381U;
         static const AkUniqueID UI = 1551306167U;
-        static const AkUniqueID VO = 1534528548U;
     } // namespace BUSSES
 
     namespace AUX_BUSSES

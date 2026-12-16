@@ -3,34 +3,12 @@
 	<Events>
 		<WorkUnit Name="Cool Tideway Game" ID="{01730BEC-D4B7-4F38-AC7E-CA010D2A047F}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="Play_Music_Switch" ID="{F94A7185-45DC-42A4-A6E0-81CFB396B237}">
-					<ChildrenList>
-						<Action Name="" ID="{0DEC8734-AAA6-4B0A-8102-F7943F50953F}" ShortID="585778945">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Music Switch" ID="{FCB868EC-5270-48A1-9AFB-11301E20C593}" WorkUnitID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
 				<Event Name="Play_Target_Spawn" ID="{2250E88C-A567-4397-921A-67C3B0D7E4A3}">
 					<ChildrenList>
 						<Action Name="" ID="{ED501747-6EF3-4174-BDFA-1AA0B2D9667F}" ShortID="49790463">
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Target Spawn" ID="{B5C35A16-2BDD-4D92-8355-630D1330E3B5}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_Weapon_Fire" ID="{6C576CC4-EA28-4A44-8093-66649D780E6A}">
-					<ChildrenList>
-						<Action Name="" ID="{1470EA6B-43BD-40B0-A0D6-E528AEF25FCA}" ShortID="1037036708">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Weapon Fire" ID="{64715C04-AA9A-4F5E-907E-C02670931C30}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -91,21 +69,10 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Play_Ambience_Wind" ID="{AF2F3B20-E338-44BA-A1BD-670B2D2E7DE3}">
+				<Event Name="Play_Waves" ID="{5ECD2521-CA66-4338-BFD8-2A5A6075BF1D}">
 					<PropertyList>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
-					<ChildrenList>
-						<Action Name="" ID="{26C4318D-97F7-4EE5-8BE2-273DEBCCCBF0}" ShortID="788891292">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="Ambience_Wind" ID="{27C453A7-F1BE-47E9-9D7F-A8DC879F737E}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-					</ChildrenList>
-				</Event>
-				<Event Name="Play_Waves" ID="{5ECD2521-CA66-4338-BFD8-2A5A6075BF1D}">
 					<ChildrenList>
 						<Action Name="" ID="{BAADC69D-24E5-4798-B820-E94001B83BAF}" ShortID="682148849">
 							<ReferenceList>
@@ -116,6 +83,154 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Folder Name="ThunderShotB" ID="{A404D298-E77B-430D-8119-C9E6FC3CA30F}" ShortID="547655604">
+					<ChildrenList>
+						<Event Name="ThunderShotB_PlaySequence" ID="{129524CC-69C8-4ED7-8D01-BFD80C7EA451}">
+							<ChildrenList>
+								<Action Name="" ID="{A2095B2F-EB86-4645-8C9A-A6F48E1C6EB8}" ShortID="742336884">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.02"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShot_Hold" ID="{BE6868EB-A276-493B-9B6E-FD501E42AAF4}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{6B27FF2E-9E47-42E1-8123-55A2BC87DC88}" ShortID="112363363">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotB" ID="{A457BAC4-CF68-48CE-90AB-B6B2E2B39DC7}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ThunderShotB_Interrupt" ID="{8B782460-2DA6-4822-9AAB-F6AF3A2D7A65}">
+							<ChildrenList>
+								<Action Name="" ID="{20D53249-BFD1-4600-9B65-9EB13A3E3F09}" ShortID="545305591">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotB" ID="{A457BAC4-CF68-48CE-90AB-B6B2E2B39DC7}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{1A09D268-1461-4D22-9415-1B6C5D29F1A0}" ShortID="474202634">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="42"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotB" ID="{A457BAC4-CF68-48CE-90AB-B6B2E2B39DC7}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="ThunderShotA" ID="{BC8D4046-5E19-431E-9D96-D39002E546FD}" ShortID="196519979">
+					<ChildrenList>
+						<Event Name="ThunderShotA_Begin" ID="{6EA0F114-A0AC-4090-92A6-0651A876D8FC}">
+							<ChildrenList>
+								<Action Name="" ID="{F2A8B343-F2F3-491D-963D-4A9F0C1B62CF}" ShortID="910242028">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotA_Press" ID="{11D8583B-3DA9-48C9-A303-EFF74D2EFEF0}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{0AEBB178-15CD-4E0F-8855-E58E6693EA89}" ShortID="363177241">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShot_Hold" ID="{F1EE4CF0-4281-4BE4-9312-0204F1550E7B}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ThunderShotA_End" ID="{80FD52E6-5A44-431D-9FB7-6145ADC76BDD}">
+							<ChildrenList>
+								<Action Name="" ID="{C5483779-5402-46BD-A082-9DC8643916DB}" ShortID="519957550">
+									<PropertyList>
+										<Property Name="FadeTime" Type="Real64" Value="0.02"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotA_Release" ID="{619364D8-D9A7-4D87-9D97-4DD946D2CA26}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{54267EF9-A7AA-4ECC-945B-EF6237B8C2D2}" ShortID="195582909">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotA_Press" ID="{11D8583B-3DA9-48C9-A303-EFF74D2EFEF0}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{BF3193ED-3899-4464-A913-BCCA7E0688F1}" ShortID="682676759">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShot_Hold" ID="{F1EE4CF0-4281-4BE4-9312-0204F1550E7B}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="ThunderShotA_Interrupt" ID="{37AD2258-1A4B-40AA-BDCF-0EADD2765630}">
+							<ChildrenList>
+								<Action Name="" ID="{A0874EC2-D2FE-4401-8C12-E3A4E9BCF28D}" ShortID="470438096">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="2"/>
+										<Property Name="Delay" Type="Real64" Value="0.4"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.3"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ThunderShotA" ID="{BC0457F7-202E-4A89-B8D3-A63077DC408D}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="Play_Ambience_Wind" ID="{7A03DD71-7318-43F7-841A-36442C2A283A}">
+					<ChildrenList>
+						<Action Name="" ID="{FC817221-823E-485F-84BE-30375CFC386C}" ShortID="160128299">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ambience_Wind" ID="{BAAB5AD8-B6F3-4BF1-B20C-B17895014E32}" WorkUnitID="{61042FF5-881E-4E77-A79F-E66EE4768503}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Music" ID="{E054768E-9889-4195-BB88-129B6CE96A8A}" ShortID="396294874">
+					<ChildrenList>
+						<Event Name="Play_Music_Switch" ID="{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}">
+							<ChildrenList>
+								<Action Name="" ID="{91543A09-CF1F-4B56-BE71-EB2A72500384}" ShortID="383188864">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Music Switch" ID="{FCB868EC-5270-48A1-9AFB-11301E20C593}" WorkUnitID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
