@@ -10,6 +10,7 @@ public class FPSController : MonoBehaviour
     [Header("Movement")]
     public float moveSpeed = 5f;
     public float jumpForce = 5f;
+     public float spawnYawOffset = 90f;
 
     [Header("Mouse Look")]
     public float mouseSensitivity = 2f;
@@ -22,6 +23,10 @@ public class FPSController : MonoBehaviour
         _rb = GetComponent<Rigidbody>();
         _rb.freezeRotation = true;
         _rb.mass = 1.0f;
+
+        Quaternion spawnRotation = transform.rotation * Quaternion.Euler(0f, spawnYawOffset, 0f);
+        transform.rotation = spawnRotation;
+        _rb.rotation = spawnRotation;
 
         _camera = GetComponentInChildren<Camera>();
 
