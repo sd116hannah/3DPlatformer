@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce3bdf2b41bcc047a6715a610466d49, type: 3}
+  m_Name: 869F342F-0E38-4F66-B149-D8DAD4676800
+  m_EditorClassIdentifier: 
+  objectName: Wind_High
+  id: 922016958
+  guid: 869F342F-0E38-4F66-B149-D8DAD4676800
+  WwiseStateGroupReference: {fileID: 11400000, guid: 4705c80d9152e7948aa7066dac169865, type: 2}
