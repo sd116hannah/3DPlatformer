@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{B3D8FCF9-7605-20F3-50A7-B64A2DE48242}",
+    "Hash": "{7761EA6F-0F17-D3B0-E999-24A3D5CB7330}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -70,12 +70,6 @@
       "GUID": "{4D7EBABD-40C1-445D-A931-762FDD0155A6}"
      },
      {
-      "Id": "1534528548",
-      "Name": "VO",
-      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\VO",
-      "GUID": "{E5A784FE-5882-42BA-861F-E1C40F312521}"
-     },
-     {
       "Id": "1551306167",
       "Name": "UI",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\UI",
@@ -88,10 +82,40 @@
       "GUID": "{9A4AAD9D-9072-4134-88E6-66C3D12A5328}"
      },
      {
+      "Id": "1850590370",
+      "Name": "SFX_MovingPlatform",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_MovingPlatform",
+      "GUID": "{B1A27F60-10DF-497E-8CE3-7D913D1EE2B0}"
+     },
+     {
       "Id": "2624074123",
       "Name": "SFX_Enemies",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Enemies",
       "GUID": "{4B36A71B-976E-4AAE-BBF4-60EBC81791D9}"
+     },
+     {
+      "Id": "2699936517",
+      "Name": "SFX_Collectible",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Collectible",
+      "GUID": "{DF6BC3AF-C0CA-41E5-BD85-4F9CCDC7B0C6}"
+     },
+     {
+      "Id": "3041765381",
+      "Name": "SFX_Weapon",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Weapon",
+      "GUID": "{DB2610F4-4405-493C-8231-479827B3FE94}"
+     },
+     {
+      "Id": "3050876598",
+      "Name": "SFX_Target",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Target",
+      "GUID": "{2CEC55EA-D7F8-4FD9-9FCB-FA6C810E3C59}"
+     },
+     {
+      "Id": "3075635753",
+      "Name": "Paintball_Impact",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Paintball_Impact",
+      "GUID": "{89D88F18-F1A2-4A06-99AD-A04411078BA2}"
      },
      {
       "Id": "3803692087",
@@ -122,6 +146,12 @@
      }
     ],
     "GameParameters": [
+     {
+      "Id": "855296609",
+      "Name": "Wind_Intensity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Wind_Intensity",
+      "GUID": "{41F08A9B-FC51-497E-A661-0A4DEA54A60A}"
+     },
      {
       "Id": "1493153371",
       "Name": "PlayerSpeed",
@@ -207,38 +237,6 @@
       ]
      },
      {
-      "Id": "3991942870",
-      "Name": "Music",
-      "ObjectPath": "\\States\\Cool Tideway Game\\Music",
-      "GUID": "{87610746-26D5-4C07-BD5D-B3007E8AE6BC}",
-      "States": [
-       {
-        "Id": "748895195",
-        "Name": "None",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\None",
-        "GUID": "{57678D97-5352-428E-B2BC-A3A6386FD6C2}"
-       },
-       {
-        "Id": "1989136617",
-        "Name": "Music_Platform1",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform1",
-        "GUID": "{37EDCD98-8608-4286-8D35-4695C329B9BA}"
-       },
-       {
-        "Id": "1989136618",
-        "Name": "Music_Platform2",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform2",
-        "GUID": "{8AA69E4C-49D7-4ACA-A90D-E84C000933BE}"
-       },
-       {
-        "Id": "1989136619",
-        "Name": "Music_Platform3",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform3",
-        "GUID": "{43554697-4D52-457E-B584-1DD6F3142FBE}"
-       }
-      ]
-     },
-     {
       "Id": "4091656514",
       "Name": "GameState",
       "ObjectPath": "\\States\\Default Work Unit\\GameState",
@@ -264,9 +262,37 @@
        }
       ]
      }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2724869341",
+      "Name": "Music_Switch",
+      "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch",
+      "GUID": "{38D3EFA6-4957-44B0-9807-0CA8E724D31E}",
+      "Switches": [
+       {
+        "Id": "1989136617",
+        "Name": "Music_Platform1",
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform1",
+        "GUID": "{666B9EFE-A86A-482C-80F2-821E71767929}"
+       },
+       {
+        "Id": "1989136618",
+        "Name": "Music_Platform2",
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform2",
+        "GUID": "{AF392A0B-97D6-4E59-96DD-FAB81C31E080}"
+       },
+       {
+        "Id": "1989136619",
+        "Name": "Music_Platform3",
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform3",
+        "GUID": "{4513250E-B0C5-4242-9CFF-41160EEAF344}"
+       }
+      ]
+     }
     ]
    }
   ],
-  "FileHash": "{08BF788E-C649-F2B8-C760-C77405AFD89E}"
+  "FileHash": "{BDCC54C5-86B0-4698-065C-9A4487525FBB}"
  }
 }

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{AB170853-9EDD-76CC-5B78-BD9E51E257F7}",
+    "Hash": "{C40B7DE8-A52D-CB35-0500-1424EAB698F2}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -46,6 +46,14 @@
       "Location": "Memory",
       "ShortName": "Wood_Creak_01.wav",
       "CachePath": "BB/{BBF6ADD5-3C52-2575-A565-ACADFD404478}.wem"
+     },
+     {
+      "Id": "300172902",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ThunderShot_Hold.wav",
+      "CachePath": "D0/{D0668164-059D-ED59-85C8-A824FBF01922}.wem"
      },
      {
       "Id": "339588708",
@@ -112,12 +120,28 @@
       "CachePath": "CF/{CF11CC55-2B39-D91F-AC79-111D5C724C79}.wem"
      },
      {
+      "Id": "637414989",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ThunderShot_Press_02.wav",
+      "CachePath": "FA/{FA1F13DB-4BB8-1568-DCB4-525E41C858AB}.wem"
+     },
+     {
       "Id": "650868239",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Low_Whoosh_02.wav",
       "CachePath": "B2/{B22CA108-4A35-909D-56C6-F34C8C1A0486}.wem"
+     },
+     {
+      "Id": "662733056",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ThunderShot_Press_01.wav",
+      "CachePath": "58/{585CD152-35D7-D22A-52EF-3D1083E04BCE}.wem"
      },
      {
       "Id": "665063536",
@@ -134,6 +158,14 @@
       "Location": "Memory",
       "ShortName": "Wood_Creak_03.wav",
       "CachePath": "44/{447AE231-D9BA-05CD-016F-62B30C1C046F}.wem"
+     },
+     {
+      "Id": "751549846",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ThunderShot_Press_03.wav",
+      "CachePath": "82/{827883B8-62CC-8016-DB14-F402BE9B9636}.wem"
      },
      {
       "Id": "761402382",
@@ -168,6 +200,14 @@
       "CachePath": "7E/{7E5AC525-73A4-D9B6-360E-75D9BB4D8621}.wem"
      },
      {
+      "Id": "890807050",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ThunderShot_Hold.wav",
+      "CachePath": "16/{161176FE-68DC-4D51-3D46-477EB8034036}.wem"
+     },
+     {
       "Id": "917687743",
       "Language": "SFX",
       "Streaming": "false",
@@ -191,20 +231,24 @@
       "ObjectPath": "\\Events\\Default Work Unit\\JumpPad_Bounce",
       "GUID": "{DDC2B1F2-F21F-4104-8AA5-E2430FACC300}",
       "MaxAttenuation": "50",
-      "DurationType": "Infinite"
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "278617630",
       "Name": "Play_Ambience",
       "ObjectPath": "\\Events\\Default Work Unit\\Play_Ambience",
       "GUID": "{CDCF5CFB-8ED2-41DA-82FF-A803C7027737}",
-      "DurationType": "Infinite"
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "1913801107",
       "Name": "Play_Ambience_Wind",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Ambience_Wind",
-      "GUID": "{AF2F3B20-E338-44BA-A1BD-670B2D2E7DE3}",
+      "GUID": "{7A03DD71-7318-43F7-841A-36442C2A283A}",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -237,7 +281,7 @@
       "Name": "Play_Moving_Platform",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Moving_Platform",
       "GUID": "{CC6796C0-030A-4271-9860-9371C9C38D17}",
-      "MaxAttenuation": "25",
+      "MaxAttenuation": "10",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -260,29 +304,16 @@
      {
       "Id": "1228139402",
       "Name": "Play_Music_Switch",
-      "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Music_Switch",
-      "GUID": "{F94A7185-45DC-42A4-A6E0-81CFB396B237}",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Music_Switch",
+      "GUID": "{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}",
       "DurationType": "Infinite",
       "SwitchContainers": [
        {
         "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "3991942870",
-         "Id": "1989136617",
-         "GUID": "{37EDCD98-8608-4286-8D35-4695C329B9BA}"
-        },
-        "MediaRefs": [
-         {
-          "Id": "535121746"
-         }
-        ]
-       },
-       {
-        "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "3991942870",
+         "GroupType": "Switch",
+         "GroupId": "2724869341",
          "Id": "1989136619",
-         "GUID": "{43554697-4D52-457E-B584-1DD6F3142FBE}"
+         "GUID": "{4513250E-B0C5-4242-9CFF-41160EEAF344}"
         },
         "MediaRefs": [
          {
@@ -292,10 +323,10 @@
        },
        {
         "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "3991942870",
+         "GroupType": "Switch",
+         "GroupId": "2724869341",
          "Id": "1989136618",
-         "GUID": "{8AA69E4C-49D7-4ACA-A90D-E84C000933BE}"
+         "GUID": "{AF392A0B-97D6-4E59-96DD-FAB81C31E080}"
         },
         "MediaRefs": [
          {
@@ -310,6 +341,7 @@
       "Name": "Play_Paintball_Impact",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Paintball_Impact",
       "GUID": "{2481AFD5-4ADC-450C-A805-3879218FEA71}",
+      "MaxAttenuation": "50",
       "DurationType": "OneShot",
       "DurationMin": "0.41708332",
       "DurationMax": "0.45879167",
@@ -335,6 +367,7 @@
       "Name": "Play_Target_Hit",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Target_Hit",
       "GUID": "{D5CAEF81-DE1E-484A-8406-E273685F2352}",
+      "MaxAttenuation": "50",
       "DurationType": "OneShot",
       "DurationMin": "0.41708332",
       "DurationMax": "0.45879167",
@@ -352,6 +385,7 @@
       "Name": "Play_Target_Spawn",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Target_Spawn",
       "GUID": "{2250E88C-A567-4397-921A-67C3B0D7E4A3}",
+      "MaxAttenuation": "20",
       "DurationType": "OneShot",
       "DurationMin": "0.625625",
       "DurationMax": "0.625625",
@@ -391,26 +425,6 @@
       ]
      },
      {
-      "Id": "3377106957",
-      "Name": "Play_Weapon_Fire",
-      "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Weapon_Fire",
-      "GUID": "{6C576CC4-EA28-4A44-8093-66649D780E6A}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.79245836",
-      "DurationMax": "0.79245836",
-      "MediaRefs": [
-       {
-        "Id": "624803891"
-       },
-       {
-        "Id": "665063536"
-       },
-       {
-        "Id": "761402382"
-       }
-      ]
-     },
-     {
       "Id": "3629196698",
       "Name": "Player_Land",
       "ObjectPath": "\\Events\\Default Work Unit\\Player_Land",
@@ -433,25 +447,50 @@
      {
       "Id": "1553148048",
       "Name": "ThunderShotA_Begin",
-      "ObjectPath": "\\Events\\Default Work Unit\\ThunderShotA\\ThunderShotA_Begin",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\ThunderShotA\\ThunderShotA_Begin",
       "GUID": "{6EA0F114-A0AC-4090-92A6-0651A876D8FC}",
       "DurationType": "OneShot",
       "DurationMin": "15.036521",
-      "DurationMax": "15.036521"
+      "DurationMax": "15.036521",
+      "MediaRefs": [
+       {
+        "Id": "637414989"
+       },
+       {
+        "Id": "662733056"
+       },
+       {
+        "Id": "751549846"
+       },
+       {
+        "Id": "890807050"
+       }
+      ]
      },
      {
       "Id": "2119183764",
       "Name": "ThunderShotA_End",
-      "ObjectPath": "\\Events\\Default Work Unit\\ThunderShotA\\ThunderShotA_End",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\ThunderShotA\\ThunderShotA_End",
       "GUID": "{80FD52E6-5A44-431D-9FB7-6145ADC76BDD}",
       "DurationType": "OneShot",
-      "DurationMin": "2.8204167",
-      "DurationMax": "2.8520834"
+      "DurationMin": "0.79245836",
+      "DurationMax": "0.79245836",
+      "MediaRefs": [
+       {
+        "Id": "624803891"
+       },
+       {
+        "Id": "665063536"
+       },
+       {
+        "Id": "761402382"
+       }
+      ]
      },
      {
       "Id": "1763899454",
       "Name": "ThunderShotA_Interrupt",
-      "ObjectPath": "\\Events\\Default Work Unit\\ThunderShotA\\ThunderShotA_Interrupt",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\ThunderShotA\\ThunderShotA_Interrupt",
       "GUID": "{37AD2258-1A4B-40AA-BDCF-0EADD2765630}",
       "MaxAttenuation": "0",
       "DurationType": "OneShot",
@@ -461,7 +500,7 @@
      {
       "Id": "4175013913",
       "Name": "ThunderShotB_Interrupt",
-      "ObjectPath": "\\Events\\Default Work Unit\\ThunderShotB\\ThunderShotB_Interrupt",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\ThunderShotB\\ThunderShotB_Interrupt",
       "GUID": "{8B782460-2DA6-4822-9AAB-F6AF3A2D7A65}",
       "MaxAttenuation": "0",
       "DurationType": "OneShot",
@@ -471,49 +510,74 @@
      {
       "Id": "2469054401",
       "Name": "ThunderShotB_PlaySequence",
-      "ObjectPath": "\\Events\\Default Work Unit\\ThunderShotB\\ThunderShotB_PlaySequence",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\ThunderShotB\\ThunderShotB_PlaySequence",
       "GUID": "{129524CC-69C8-4ED7-8D01-BFD80C7EA451}",
       "DurationType": "Mixed",
-      "DurationMin": "2.8204167",
-      "DurationMax": "Infinite"
+      "DurationMin": "0.79245836",
+      "DurationMax": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "300172902"
+       },
+       {
+        "Id": "624803891"
+       },
+       {
+        "Id": "637414989"
+       },
+       {
+        "Id": "662733056"
+       },
+       {
+        "Id": "665063536"
+       },
+       {
+        "Id": "751549846"
+       },
+       {
+        "Id": "761402382"
+       }
+      ]
      }
     ],
-    "StateGroups": [
+    "GameParameters": [
      {
-      "Id": "3991942870",
-      "Name": "Music",
-      "ObjectPath": "\\States\\Cool Tideway Game\\Music",
-      "GUID": "{87610746-26D5-4C07-BD5D-B3007E8AE6BC}",
-      "States": [
-       {
-        "Id": "748895195",
-        "Name": "None",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\None",
-        "GUID": "{57678D97-5352-428E-B2BC-A3A6386FD6C2}"
-       },
+      "Id": "855296609",
+      "Name": "Wind_Intensity",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Wind_Intensity",
+      "GUID": "{41F08A9B-FC51-497E-A661-0A4DEA54A60A}"
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2724869341",
+      "Name": "Music_Switch",
+      "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch",
+      "GUID": "{38D3EFA6-4957-44B0-9807-0CA8E724D31E}",
+      "Switches": [
        {
         "Id": "1989136617",
         "Name": "Music_Platform1",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform1",
-        "GUID": "{37EDCD98-8608-4286-8D35-4695C329B9BA}"
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform1",
+        "GUID": "{666B9EFE-A86A-482C-80F2-821E71767929}"
        },
        {
         "Id": "1989136618",
         "Name": "Music_Platform2",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform2",
-        "GUID": "{8AA69E4C-49D7-4ACA-A90D-E84C000933BE}"
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform2",
+        "GUID": "{AF392A0B-97D6-4E59-96DD-FAB81C31E080}"
        },
        {
         "Id": "1989136619",
         "Name": "Music_Platform3",
-        "ObjectPath": "\\States\\Cool Tideway Game\\Music\\Music_Platform3",
-        "GUID": "{43554697-4D52-457E-B584-1DD6F3142FBE}"
+        "ObjectPath": "\\Switches\\Cool Tideway Game\\Music_Switch\\Music_Platform3",
+        "GUID": "{4513250E-B0C5-4242-9CFF-41160EEAF344}"
        }
       ]
      }
     ]
    }
   ],
-  "FileHash": "{D6F91DCF-B4EA-60A6-D635-2F3892F98873}"
+  "FileHash": "{C24D0C9F-F6F4-0599-8C1D-AEC9091AC4F8}"
  }
 }

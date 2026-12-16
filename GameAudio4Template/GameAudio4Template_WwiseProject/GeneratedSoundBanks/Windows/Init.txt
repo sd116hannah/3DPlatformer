@@ -1,7 +1,6 @@
 State Group	ID	Name			Wwise Object Path	Notes
 	1176052424	Location			\Default Work Unit\Location	
 	1537061107	Wind			\Cool Tideway Game\Wind	
-	3991942870	Music			\Cool Tideway Game\Music	
 	4091656514	GameState			\Default Work Unit\GameState	
 
 State	ID	Name	State Group			Notes
@@ -13,10 +12,6 @@ State	ID	Name	State Group			Notes
 	748895195	None	Wind			
 	828332428	Wind_Med	Wind			
 	922016958	Wind_High	Wind			
-	748895195	None	Music			
-	1989136617	Music_Platform1	Music			
-	1989136618	Music_Platform2	Music			
-	1989136619	Music_Platform3	Music			
 	89505537	Gameplay	GameState			
 	319258907	Paused	GameState			
 	748895195	None	GameState			
@@ -26,10 +21,14 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 	217780010	SFX_Player			\Default Work Unit\Master Audio Bus\SFX\SFX_Player	
 	393239870	SFX			\Default Work Unit\Master Audio Bus\SFX	
 	620878633	Music_Gameplay			\Default Work Unit\Master Audio Bus\Music\Music_Gameplay	
-	1534528548	VO			\Default Work Unit\Master Audio Bus\VO	
 	1551306167	UI			\Default Work Unit\Master Audio Bus\UI	
 	1598298728	Music_Menu			\Default Work Unit\Master Audio Bus\Music\Music_Menu	
+	1850590370	SFX_MovingPlatform			\Default Work Unit\Master Audio Bus\SFX\SFX_MovingPlatform	
 	2624074123	SFX_Enemies			\Default Work Unit\Master Audio Bus\SFX\SFX_Enemies	
+	2699936517	SFX_Collectible			\Default Work Unit\Master Audio Bus\SFX\SFX_Collectible	
+	3041765381	SFX_Weapon			\Default Work Unit\Master Audio Bus\SFX\SFX_Weapon	
+	3050876598	SFX_Target			\Default Work Unit\Master Audio Bus\SFX\SFX_Target	
+	3075635753	Paintball_Impact			\Default Work Unit\Master Audio Bus\SFX\Paintball_Impact	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
 
