@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 16f0315577fc3b40b00198fe273d40fd
     GuidInternal: 
-    m_lastTime: -8584046437823300691
+    m_lastTime: -8584042095403909662
     List:
     - name: Ambience
       guid: 1d9f6902a2b8474e9ff56aa7c50d6507
@@ -128,6 +128,26 @@ MonoBehaviour:
         ObjectType: 2
         guid: 9dad4a9a7290344188e666c3d12a5328
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Music\Music_Menu
+    - name: Paintball_Impact
+      guid: 188fd889a2f1064a99ada04411078ba2
+      id: 3075635753
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: SFX
+        ObjectType: 2
+        guid: c5a856c5f75c3a48bdf133038fde4ca5
+      - ElementName: Paintball_Impact
+        ObjectType: 2
+        guid: 188fd889a2f1064a99ada04411078ba2
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\Paintball_Impact
     - name: Reverb_Room
       guid: 1a636abc6e8786409f308d3be75730a9
       id: 3258416929
@@ -162,6 +182,26 @@ MonoBehaviour:
         ObjectType: 2
         guid: c5a856c5f75c3a48bdf133038fde4ca5
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX
+    - name: SFX_Collectible
+      guid: afc36bdfcac0e541bd854f9ccdc7b0c6
+      id: 2699936517
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: SFX
+        ObjectType: 2
+        guid: c5a856c5f75c3a48bdf133038fde4ca5
+      - ElementName: SFX_Collectible
+        ObjectType: 2
+        guid: afc36bdfcac0e541bd854f9ccdc7b0c6
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_Collectible
     - name: SFX_Enemies
       guid: 1ba7364b6e97ae4abbf460ebc81791d9
       id: 2624074123
@@ -182,6 +222,26 @@ MonoBehaviour:
         ObjectType: 2
         guid: 1ba7364b6e97ae4abbf460ebc81791d9
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_Enemies
+    - name: SFX_MovingPlatform
+      guid: 607fa2b1df107e498ce37d913d1ee2b0
+      id: 1850590370
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: SFX
+        ObjectType: 2
+        guid: c5a856c5f75c3a48bdf133038fde4ca5
+      - ElementName: SFX_MovingPlatform
+        ObjectType: 2
+        guid: 607fa2b1df107e498ce37d913d1ee2b0
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_MovingPlatform
     - name: SFX_Player
       guid: 623043d30de1bd4e99b601f730c43c12
       id: 217780010
@@ -202,6 +262,46 @@ MonoBehaviour:
         ObjectType: 2
         guid: 623043d30de1bd4e99b601f730c43c12
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_Player
+    - name: SFX_Target
+      guid: ea55ec2cf8d7d94f9fcbfa6c810e3c59
+      id: 3050876598
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: SFX
+        ObjectType: 2
+        guid: c5a856c5f75c3a48bdf133038fde4ca5
+      - ElementName: SFX_Target
+        ObjectType: 2
+        guid: ea55ec2cf8d7d94f9fcbfa6c810e3c59
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_Target
+    - name: SFX_Weapon
+      guid: f41026db05443c498231479827b3fe94
+      id: 3041765381
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: SFX
+        ObjectType: 2
+        guid: c5a856c5f75c3a48bdf133038fde4ca5
+      - ElementName: SFX_Weapon
+        ObjectType: 2
+        guid: f41026db05443c498231479827b3fe94
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\SFX_Weapon
     - name: UI
       guid: aa7471edb8f45146b4e657d0af5694c7
       id: 1551306167
@@ -219,23 +319,6 @@ MonoBehaviour:
         ObjectType: 2
         guid: aa7471edb8f45146b4e657d0af5694c7
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\UI
-    - name: VO
-      guid: fe84a7e58258ba42861fe1c40f312521
-      id: 1534528548
-      PathAndIcons:
-      - ElementName: Master-Mixer Hierarchy
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: 16f0315577fc3b40b00198fe273d40fd
-      - ElementName: Master Audio Bus
-        ObjectType: 2
-        guid: d8a41415a61d2a41a17e75ca0c2149f3
-      - ElementName: VO
-        ObjectType: 2
-        guid: fe84a7e58258ba42861fe1c40f312521
-      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\VO
   BankWwu:
   - PhysicalPath: SoundBanks\Default Work Unit.wwu
     PathAndIcons:
@@ -276,10 +359,27 @@ MonoBehaviour:
     ParentPath: Events\Cool Tideway Game
     guid: ec0b7301b7d4384fac7eca010d2a047f
     GuidInternal: 
-    m_lastTime: -8584042310224653469
+    m_lastTime: -8584042117828889734
     List:
+    - name: Music
+      guid: 8e7654e089989541bb88129b6ce96a8a
+      id: 3991942870
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
+      Path: Events\Cool Tideway Game\Music
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
     - name: Play_Ambience_Wind
-      guid: 203b2faf38e3ba44a1bd670b2d2e7de3
+      guid: 71dd037a1873f743841a36442c2a283a
       id: 1913801107
       PathAndIcons:
       - ElementName: Events
@@ -290,7 +390,7 @@ MonoBehaviour:
         guid: ec0b7301b7d4384fac7eca010d2a047f
       - ElementName: Play_Ambience_Wind
         ObjectType: 3
-        guid: 203b2faf38e3ba44a1bd670b2d2e7de3
+        guid: 71dd037a1873f743841a36442c2a283a
       Path: Events\Cool Tideway Game\Play_Ambience_Wind
       maxAttenuation: 0
       maxDuration: 0
@@ -326,11 +426,11 @@ MonoBehaviour:
         ObjectType: 3
         guid: c09667cc0a03714298609371c9c38d17
       Path: Events\Cool Tideway Game\Play_Moving_Platform
-      maxAttenuation: 25
+      maxAttenuation: 10
       maxDuration: 0
       minDuration: 0
     - name: Play_Music_Switch
-      guid: 85714af9dc45a442a6e081cfb396b237
+      guid: dfb99cf0ec83f24d9dccc84e0f0a6248
       id: 1228139402
       PathAndIcons:
       - ElementName: Events
@@ -339,10 +439,13 @@ MonoBehaviour:
       - ElementName: Cool Tideway Game
         ObjectType: 12
         guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
       - ElementName: Play_Music_Switch
         ObjectType: 3
-        guid: 85714af9dc45a442a6e081cfb396b237
-      Path: Events\Cool Tideway Game\Play_Music_Switch
+        guid: dfb99cf0ec83f24d9dccc84e0f0a6248
+      Path: Events\Cool Tideway Game\Music\Play_Music_Switch
       maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
@@ -360,7 +463,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: d5af8124dc4a0c45a8053879218fea71
       Path: Events\Cool Tideway Game\Play_Paintball_Impact
-      maxAttenuation: 0
+      maxAttenuation: 50
       maxDuration: 0.45879167
       minDuration: 0.41708332
     - name: Play_Target_Hit
@@ -377,7 +480,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 81efcad51ede4a488406e273685f2352
       Path: Events\Cool Tideway Game\Play_Target_Hit
-      maxAttenuation: 0
+      maxAttenuation: 50
       maxDuration: 0.45879167
       minDuration: 0.41708332
     - name: Play_Target_Spawn
@@ -394,7 +497,7 @@ MonoBehaviour:
         ObjectType: 3
         guid: 8ce8502267a59743921a67c3b0d7e4a3
       Path: Events\Cool Tideway Game\Play_Target_Spawn
-      maxAttenuation: 0
+      maxAttenuation: 20
       maxDuration: 0.625625
       minDuration: 0.625625
     - name: Play_UI_Click
@@ -431,9 +534,9 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
-    - name: Play_Weapon_Fire
-      guid: c46c576c28ea444a809366649d780e6a
-      id: 3377106957
+    - name: ThunderShotA
+      guid: 46408dbc195e1e439d96d39002e546fd
+      id: 1902952110
       PathAndIcons:
       - ElementName: Events
         ObjectType: 5
@@ -441,12 +544,129 @@ MonoBehaviour:
       - ElementName: Cool Tideway Game
         ObjectType: 12
         guid: ec0b7301b7d4384fac7eca010d2a047f
-      - ElementName: Play_Weapon_Fire
+      - ElementName: ThunderShotA
+        ObjectType: 4
+        guid: 46408dbc195e1e439d96d39002e546fd
+      Path: Events\Cool Tideway Game\ThunderShotA
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: ThunderShotA_Begin
+      guid: 14f1a06eaca0904092a60651a876d8fc
+      id: 1553148048
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotA
+        ObjectType: 4
+        guid: 46408dbc195e1e439d96d39002e546fd
+      - ElementName: ThunderShotA_Begin
         ObjectType: 3
-        guid: c46c576c28ea444a809366649d780e6a
-      Path: Events\Cool Tideway Game\Play_Weapon_Fire
+        guid: 14f1a06eaca0904092a60651a876d8fc
+      Path: Events\Cool Tideway Game\ThunderShotA\ThunderShotA_Begin
+      maxAttenuation: 0
+      maxDuration: 15.036521
+      minDuration: 15.036521
+    - name: ThunderShotA_End
+      guid: e652fd80445a1d439fb76145adc76bdd
+      id: 2119183764
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotA
+        ObjectType: 4
+        guid: 46408dbc195e1e439d96d39002e546fd
+      - ElementName: ThunderShotA_End
+        ObjectType: 3
+        guid: e652fd80445a1d439fb76145adc76bdd
+      Path: Events\Cool Tideway Game\ThunderShotA\ThunderShotA_End
       maxAttenuation: 0
       maxDuration: 0.79245836
+      minDuration: 0.79245836
+    - name: ThunderShotA_Interrupt
+      guid: 5822ad374b1aaa40bdcf0eadd2765630
+      id: 1763899454
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotA
+        ObjectType: 4
+        guid: 46408dbc195e1e439d96d39002e546fd
+      - ElementName: ThunderShotA_Interrupt
+        ObjectType: 3
+        guid: 5822ad374b1aaa40bdcf0eadd2765630
+      Path: Events\Cool Tideway Game\ThunderShotA\ThunderShotA_Interrupt
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: ThunderShotB
+      guid: 98d204a47be70d438119c9e6fc3ca30f
+      id: 1902952109
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotB
+        ObjectType: 4
+        guid: 98d204a47be70d438119c9e6fc3ca30f
+      Path: Events\Cool Tideway Game\ThunderShotB
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: ThunderShotB_Interrupt
+      guid: 6024788ba62d22489aabf6af3a2d7a65
+      id: 4175013913
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotB
+        ObjectType: 4
+        guid: 98d204a47be70d438119c9e6fc3ca30f
+      - ElementName: ThunderShotB_Interrupt
+        ObjectType: 3
+        guid: 6024788ba62d22489aabf6af3a2d7a65
+      Path: Events\Cool Tideway Game\ThunderShotB\ThunderShotB_Interrupt
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: ThunderShotB_PlaySequence
+      guid: cc249512c869d74e8d01bfd80c7ea451
+      id: 2469054401
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: ThunderShotB
+        ObjectType: 4
+        guid: 98d204a47be70d438119c9e6fc3ca30f
+      - ElementName: ThunderShotB_PlaySequence
+        ObjectType: 3
+        guid: cc249512c869d74e8d01bfd80c7ea451
+      Path: Events\Cool Tideway Game\ThunderShotB\ThunderShotB_PlaySequence
+      maxAttenuation: 0
+      maxDuration: Infinity
       minDuration: 0.79245836
   - PhysicalPath: Events\Default Work Unit.wwu
     PathAndIcons:
@@ -459,7 +679,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: d87f27d9e068ac4bbcdc4615d4645d88
     GuidInternal: 
-    m_lastTime: -8584042310224643401
+    m_lastTime: -8584042105119716309
     List:
     - name: JumpPad_Bounce
       guid: f2b1c2dd1ff204418aa5e2430facc300
@@ -546,140 +766,6 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
-    - name: ThunderShotA
-      guid: 46408dbc195e1e439d96d39002e546fd
-      id: 1902952110
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotA
-        ObjectType: 4
-        guid: 46408dbc195e1e439d96d39002e546fd
-      Path: Events\Default Work Unit\ThunderShotA
-      maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
-    - name: ThunderShotA_Begin
-      guid: 14f1a06eaca0904092a60651a876d8fc
-      id: 1553148048
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotA
-        ObjectType: 4
-        guid: 46408dbc195e1e439d96d39002e546fd
-      - ElementName: ThunderShotA_Begin
-        ObjectType: 3
-        guid: 14f1a06eaca0904092a60651a876d8fc
-      Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_Begin
-      maxAttenuation: 0
-      maxDuration: 15.036521
-      minDuration: 15.036521
-    - name: ThunderShotA_End
-      guid: e652fd80445a1d439fb76145adc76bdd
-      id: 2119183764
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotA
-        ObjectType: 4
-        guid: 46408dbc195e1e439d96d39002e546fd
-      - ElementName: ThunderShotA_End
-        ObjectType: 3
-        guid: e652fd80445a1d439fb76145adc76bdd
-      Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_End
-      maxAttenuation: 0
-      maxDuration: 2.8520834
-      minDuration: 2.8204167
-    - name: ThunderShotA_Interrupt
-      guid: 5822ad374b1aaa40bdcf0eadd2765630
-      id: 1763899454
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotA
-        ObjectType: 4
-        guid: 46408dbc195e1e439d96d39002e546fd
-      - ElementName: ThunderShotA_Interrupt
-        ObjectType: 3
-        guid: 5822ad374b1aaa40bdcf0eadd2765630
-      Path: Events\Default Work Unit\ThunderShotA\ThunderShotA_Interrupt
-      maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
-    - name: ThunderShotB
-      guid: 98d204a47be70d438119c9e6fc3ca30f
-      id: 1902952109
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotB
-        ObjectType: 4
-        guid: 98d204a47be70d438119c9e6fc3ca30f
-      Path: Events\Default Work Unit\ThunderShotB
-      maxAttenuation: 0
-      maxDuration: -1
-      minDuration: -1
-    - name: ThunderShotB_Interrupt
-      guid: 6024788ba62d22489aabf6af3a2d7a65
-      id: 4175013913
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotB
-        ObjectType: 4
-        guid: 98d204a47be70d438119c9e6fc3ca30f
-      - ElementName: ThunderShotB_Interrupt
-        ObjectType: 3
-        guid: 6024788ba62d22489aabf6af3a2d7a65
-      Path: Events\Default Work Unit\ThunderShotB\ThunderShotB_Interrupt
-      maxAttenuation: 0
-      maxDuration: 0
-      minDuration: 0
-    - name: ThunderShotB_PlaySequence
-      guid: cc249512c869d74e8d01bfd80c7ea451
-      id: 2469054401
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: d87f27d9e068ac4bbcdc4615d4645d88
-      - ElementName: ThunderShotB
-        ObjectType: 4
-        guid: 98d204a47be70d438119c9e6fc3ca30f
-      - ElementName: ThunderShotB_PlaySequence
-        ObjectType: 3
-        guid: cc249512c869d74e8d01bfd80c7ea451
-      Path: Events\Default Work Unit\ThunderShotB\ThunderShotB_PlaySequence
-      maxAttenuation: 0
-      maxDuration: Infinity
-      minDuration: 2.8204167
   RtpcWwu:
   - PhysicalPath: Game Parameters\Cool Tideway Game.wwu
     PathAndIcons:
@@ -733,7 +819,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: e0db7c5ce3c91346813b6ebf8e9f8768
     GuidInternal: 
-    m_lastTime: -8584046437823488269
+    m_lastTime: -8584042114412423605
     List:
     - name: JumpPadCounter
       guid: c09415bb21e3ce43ac8f133e124c707b
@@ -749,6 +835,20 @@ MonoBehaviour:
         ObjectType: 13
         guid: c09415bb21e3ce43ac8f133e124c707b
       Path: Game Parameters\Default Work Unit\JumpPadCounter
+    - name: Wind_Intensity
+      guid: 9b8af04151fc7e49a6610a4dea54a60a
+      id: 855296609
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: e0db7c5ce3c91346813b6ebf8e9f8768
+      - ElementName: Wind_Intensity
+        ObjectType: 13
+        guid: 9b8af04151fc7e49a6610a4dea54a60a
+      Path: Game Parameters\Default Work Unit\Wind_Intensity
   StateWwu:
   - PhysicalPath: States\Cool Tideway Game.wwu
     PathAndIcons:
@@ -761,90 +861,8 @@ MonoBehaviour:
     ParentPath: States\Cool Tideway Game
     guid: 6d88c57095814e46913cf4ac75171126
     GuidInternal: 
-    m_lastTime: -8584042310224346591
+    m_lastTime: -8584042160051770414
     List:
-    - name: Music
-      guid: 46076187d526074cbd5db3007e8ae6bc
-      id: 3991942870
-      PathAndIcons:
-      - ElementName: States
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Cool Tideway Game
-        ObjectType: 12
-        guid: 6d88c57095814e46913cf4ac75171126
-      - ElementName: Music
-        ObjectType: 9
-        guid: 46076187d526074cbd5db3007e8ae6bc
-      Path: States\Cool Tideway Game\Music
-      values:
-      - name: Music_Platform1
-        guid: 98cded37088686428d354695c329b9ba
-        id: 1989136617
-        PathAndIcons:
-        - ElementName: States
-          ObjectType: 5
-          guid: 00000000000000000000000000000000
-        - ElementName: Cool Tideway Game
-          ObjectType: 12
-          guid: 6d88c57095814e46913cf4ac75171126
-        - ElementName: Music
-          ObjectType: 9
-          guid: 46076187d526074cbd5db3007e8ae6bc
-        - ElementName: Music_Platform1
-          ObjectType: 8
-          guid: 98cded37088686428d354695c329b9ba
-      - name: Music_Platform2
-        guid: 4c9ea68ad749ca4aa90de84c000933be
-        id: 1989136618
-        PathAndIcons:
-        - ElementName: States
-          ObjectType: 5
-          guid: 00000000000000000000000000000000
-        - ElementName: Cool Tideway Game
-          ObjectType: 12
-          guid: 6d88c57095814e46913cf4ac75171126
-        - ElementName: Music
-          ObjectType: 9
-          guid: 46076187d526074cbd5db3007e8ae6bc
-        - ElementName: Music_Platform2
-          ObjectType: 8
-          guid: 4c9ea68ad749ca4aa90de84c000933be
-      - name: Music_Platform3
-        guid: 97465543524d7e45b5841dd6f3142fbe
-        id: 1989136619
-        PathAndIcons:
-        - ElementName: States
-          ObjectType: 5
-          guid: 00000000000000000000000000000000
-        - ElementName: Cool Tideway Game
-          ObjectType: 12
-          guid: 6d88c57095814e46913cf4ac75171126
-        - ElementName: Music
-          ObjectType: 9
-          guid: 46076187d526074cbd5db3007e8ae6bc
-        - ElementName: Music_Platform3
-          ObjectType: 8
-          guid: 97465543524d7e45b5841dd6f3142fbe
-      - name: None
-        guid: 978d675752538e42b2bca3a6386fd6c2
-        id: 748895195
-        PathAndIcons:
-        - ElementName: States
-          ObjectType: 5
-          guid: 00000000000000000000000000000000
-        - ElementName: Cool Tideway Game
-          ObjectType: 12
-          guid: 6d88c57095814e46913cf4ac75171126
-        - ElementName: Music
-          ObjectType: 9
-          guid: 46076187d526074cbd5db3007e8ae6bc
-        - ElementName: None
-          ObjectType: 8
-          guid: 978d675752538e42b2bca3a6386fd6c2
-      ValueGuids: []
-      ValueIcons: []
-      valuesInternal: []
     - name: Wind
       guid: 0cc4d0fb4f4c20419a6c5e1141639ed0
       id: 1537061107
@@ -1089,6 +1107,85 @@ MonoBehaviour:
       ValueIcons: []
       valuesInternal: []
   SwitchWwu:
+  - PhysicalPath: Switches\Cool Tideway Game.wwu
+    PathAndIcons:
+    - ElementName: Switches
+      ObjectType: 5
+      guid: 00000000000000000000000000000000
+    - ElementName: Cool Tideway Game
+      ObjectType: 12
+      guid: b5700fafc993164f80a386b21042536d
+    ParentPath: Switches\Cool Tideway Game
+    guid: b5700fafc993164f80a386b21042536d
+    GuidInternal: 
+    m_lastTime: -8584042160051643987
+    List:
+    - name: Music_Switch
+      guid: a6efd3385749b04498070ca8e724d31e
+      id: 2724869341
+      PathAndIcons:
+      - ElementName: Switches
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: b5700fafc993164f80a386b21042536d
+      - ElementName: Music_Switch
+        ObjectType: 11
+        guid: a6efd3385749b04498070ca8e724d31e
+      Path: Switches\Cool Tideway Game\Music_Switch
+      values:
+      - name: Music_Platform1
+        guid: fe9e6b666aa82c4880f2821e71767929
+        id: 1989136617
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Cool Tideway Game
+          ObjectType: 12
+          guid: b5700fafc993164f80a386b21042536d
+        - ElementName: Music_Switch
+          ObjectType: 11
+          guid: a6efd3385749b04498070ca8e724d31e
+        - ElementName: Music_Platform1
+          ObjectType: 10
+          guid: fe9e6b666aa82c4880f2821e71767929
+      - name: Music_Platform2
+        guid: 0b2a39afd697594e96ddfab81c31e080
+        id: 1989136618
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Cool Tideway Game
+          ObjectType: 12
+          guid: b5700fafc993164f80a386b21042536d
+        - ElementName: Music_Switch
+          ObjectType: 11
+          guid: a6efd3385749b04498070ca8e724d31e
+        - ElementName: Music_Platform2
+          ObjectType: 10
+          guid: 0b2a39afd697594e96ddfab81c31e080
+      - name: Music_Platform3
+        guid: 0e251345c5b042429cff41160eeaf344
+        id: 1989136619
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Cool Tideway Game
+          ObjectType: 12
+          guid: b5700fafc993164f80a386b21042536d
+        - ElementName: Music_Switch
+          ObjectType: 11
+          guid: a6efd3385749b04498070ca8e724d31e
+        - ElementName: Music_Platform3
+          ObjectType: 10
+          guid: 0e251345c5b042429cff41160eeaf344
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
   - PhysicalPath: Switches\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Switches
@@ -1117,7 +1214,7 @@ MonoBehaviour:
     m_lastTime: -8584046437822760604
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f00000011000000130000001400000017000000180000001b0000001e0000001f000000200000002100000022000000240000002600000028000000290000002a0000002b0000002c000000
+  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f000000110000001200000013000000140000001700000018000000190000001a0000001b0000001c0000001e0000001f0000002000000021000000220000002300000024000000250000002600000028000000290000002a0000002b0000002c0000002e0000005a00000096670300a9750300
   AutoSyncSelection: 0
   autoPopulateEnabled: 1
   currentDataSource: 0

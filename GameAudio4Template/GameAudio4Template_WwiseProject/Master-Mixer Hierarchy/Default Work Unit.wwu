@@ -11,9 +11,20 @@
 					</ReferenceList>
 					<ChildrenList>
 						<Bus Name="Music" ID="{B0DB257C-526E-4488-999F-CB265DF3241B}">
+							<PropertyList>
+								<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+							</PropertyList>
 							<ChildrenList>
-								<Bus Name="Music_Gameplay" ID="{4D7EBABD-40C1-445D-A931-762FDD0155A6}"/>
-								<Bus Name="Music_Menu" ID="{9A4AAD9D-9072-4134-88E6-66C3D12A5328}"/>
+								<Bus Name="Music_Gameplay" ID="{4D7EBABD-40C1-445D-A931-762FDD0155A6}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Music_Menu" ID="{9A4AAD9D-9072-4134-88E6-66C3D12A5328}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
 							</ChildrenList>
 							<StateInfo>
 								<StatePropertyList>
@@ -51,9 +62,45 @@
 							</StateInfo>
 						</Bus>
 						<Bus Name="SFX" ID="{C556A8C5-5CF7-483A-BDF1-33038FDE4CA5}">
+							<PropertyList>
+								<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+							</PropertyList>
 							<ChildrenList>
-								<Bus Name="SFX_Player" ID="{D3433062-E10D-4EBD-99B6-01F730C43C12}"/>
-								<Bus Name="SFX_Enemies" ID="{4B36A71B-976E-4AAE-BBF4-60EBC81791D9}"/>
+								<Bus Name="SFX_Player" ID="{D3433062-E10D-4EBD-99B6-01F730C43C12}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="SFX_Enemies" ID="{4B36A71B-976E-4AAE-BBF4-60EBC81791D9}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="SFX_Target" ID="{2CEC55EA-D7F8-4FD9-9FCB-FA6C810E3C59}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="SFX_Weapon" ID="{DB2610F4-4405-493C-8231-479827B3FE94}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Paintball_Impact" ID="{89D88F18-F1A2-4A06-99AD-A04411078BA2}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="SFX_MovingPlatform" ID="{B1A27F60-10DF-497E-8CE3-7D913D1EE2B0}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="SFX_Collectible" ID="{DF6BC3AF-C0CA-41E5-BD85-4F9CCDC7B0C6}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
 							</ChildrenList>
 							<StateInfo>
 								<StateGroupList>
@@ -73,24 +120,21 @@
 								</CustomStateList>
 							</StateInfo>
 						</Bus>
-						<Bus Name="VO" ID="{E5A784FE-5882-42BA-861F-E1C40F312521}">
+						<Bus Name="Ambience" ID="{02699F1D-B8A2-4E47-9FF5-6AA7C50D6507}">
 							<PropertyList>
-								<Property Name="MaxDuckVolume" Type="Real64" Value="-12"/>
+								<Property Name="MaxDuckVolume" Type="Real64" Value="-5"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-12</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
-							<DuckingList>
-								<DuckItem>
-									<BusRef Name="SFX" ID="{C556A8C5-5CF7-483A-BDF1-33038FDE4CA5}"/>
-									<DuckingParam>
-										<Volume>-6</Volume>
-										<FadeInTime>0.100000001490116</FadeInTime>
-										<FadeOutTime>0.200000002980232</FadeOutTime>
-										<FadeCurve>FadeLinear</FadeCurve>
-									</DuckingParam>
-								</DuckItem>
-							</DuckingList>
 						</Bus>
-						<Bus Name="Ambience" ID="{02699F1D-B8A2-4E47-9FF5-6AA7C50D6507}"/>
-						<Bus Name="UI" ID="{ED7174AA-F4B8-4651-B4E6-57D0AF5694C7}"/>
+						<Bus Name="UI" ID="{ED7174AA-F4B8-4651-B4E6-57D0AF5694C7}">
+							<PropertyList>
+								<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+							</PropertyList>
+						</Bus>
 						<AuxBus Name="Reverb_Room" ID="{BC6A631A-876E-4086-9F30-8D3BE75730A9}">
 							<ObjectLists>
 								<ObjectList Name="Effects">
