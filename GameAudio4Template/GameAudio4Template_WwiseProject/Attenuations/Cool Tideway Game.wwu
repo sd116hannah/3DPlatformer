@@ -5,7 +5,7 @@
 			<ChildrenList>
 				<Attenuation Name="Att_MovingPlatform" ID="{A5BF591D-8ED5-4353-9FD0-8E019101C07F}" ShortID="864139103">
 					<PropertyList>
-						<Property Name="RadiusMax" Type="Real64" Value="25"/>
+						<Property Name="RadiusMax" Type="Real64" Value="10"/>
 					</PropertyList>
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
@@ -21,7 +21,7 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>25</XPos>
+											<XPos>10</XPos>
 											<YPos>-200</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -42,7 +42,7 @@
 							<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
 						</HighPassFilterUsage>
 						<SpreadUsage>
-							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+							<CurveUsageInfo Platform="Linked" CurveToUse="None">
 								<Curve Name="Spread" ID="{7245D5CC-340E-454E-8C36-852EB20B4BF2}">
 									<PropertyList>
 										<Property Name="Flags" Type="int32" Value="1"/>
@@ -54,13 +54,13 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>5</XPos>
-											<YPos>-0</YPos>
+											<XPos>2</XPos>
+											<YPos>0</YPos>
 											<Flags>0</Flags>
 										</Point>
 										<Point>
-											<XPos>25</XPos>
-											<YPos>-0</YPos>
+											<XPos>10</XPos>
+											<YPos>0</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
@@ -109,6 +109,9 @@
 					</CurveUsageInfoList>
 				</Attenuation>
 				<Attenuation Name="Att_PaintballImpact" ID="{7897DF9A-FBE8-433A-AE22-DD34C335CB1E}" ShortID="869776420">
+					<PropertyList>
+						<Property Name="RadiusMax" Type="Real64" Value="50"/>
+					</PropertyList>
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
@@ -123,7 +126,7 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>100</XPos>
+											<XPos>50</XPos>
 											<YPos>-200</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -188,6 +191,9 @@
 					</CurveUsageInfoList>
 				</Attenuation>
 				<Attenuation Name="Att_TargetHit" ID="{030A5596-D062-4DD4-9105-A50AF0D6DE09}" ShortID="597609926">
+					<PropertyList>
+						<Property Name="RadiusMax" Type="Real64" Value="50"/>
+					</PropertyList>
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
 							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
@@ -202,7 +208,7 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>100</XPos>
+											<XPos>50</XPos>
 											<YPos>-200</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -268,7 +274,7 @@
 				</Attenuation>
 				<Attenuation Name="Att_TargetSpawn" ID="{4578B8E3-DB99-4583-B5BF-0B58CCA47CB6}" ShortID="841243983">
 					<PropertyList>
-						<Property Name="RadiusMax" Type="Real64" Value="50"/>
+						<Property Name="RadiusMax" Type="Real64" Value="20"/>
 					</PropertyList>
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
@@ -280,11 +286,11 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-0</YPos>
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>50</XPos>
+											<XPos>20</XPos>
 											<YPos>-200</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -311,7 +317,7 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>50</XPos>
+											<XPos>20</XPos>
 											<YPos>60</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -323,7 +329,7 @@
 							<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
 						</HighPassFilterUsage>
 						<SpreadUsage>
-							<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+							<CurveUsageInfo Platform="Linked" CurveToUse="None">
 								<Curve Name="Spread" ID="{04920398-627D-4306-92DB-AB8F6A76C1F3}">
 									<PropertyList>
 										<Property Name="Flags" Type="int32" Value="1"/>
@@ -335,12 +341,12 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>17.57396</XPos>
+											<XPos>7.029584</XPos>
 											<YPos>0</YPos>
 											<Flags>0</Flags>
 										</Point>
 										<Point>
-											<XPos>50</XPos>
+											<XPos>20</XPos>
 											<YPos>0</YPos>
 											<Flags>37</Flags>
 										</Point>
