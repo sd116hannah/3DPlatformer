@@ -110,6 +110,7 @@ public abstract class Target : MonoBehaviour, IHittable
 
     void SetRenderColor(Color colour) 
     {
+        if (!_targetRenderer) return;
         _targetRenderer.material.color = colour;
     }
     
