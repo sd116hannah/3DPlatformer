@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7679730137008497648}
   - component: {fileID: 33520960637509919}
   - component: {fileID: 1753856547236033929}
-  - component: {fileID: 9210727074226935117}
+  - component: {fileID: 8016070765707397762}
   m_Layer: 0
   m_Name: StalkerTarget
   m_TagString: Untagged
@@ -48,8 +48,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b42650e1813278c4b8709131ffa4b51b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHits: 4
-  points: 10
+  maxHits: 1
+  points: 1
   flashDuration: 0.1
   onDown:
     m_PersistentCalls:
@@ -78,8 +78,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   damageToPlayer: 2
---- !u!136 &9210727074226935117
-CapsuleCollider:
+--- !u!65 &8016070765707397762
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -96,11 +96,9 @@ CapsuleCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.38819152
-  m_Height: 1.3015782
-  m_Direction: 1
-  m_Center: {x: -0.036534615, y: -0.114575066, z: 1.4443873e-16}
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1.2360909, z: 0.78434205}
+  m_Center: {x: -3.293605e-18, y: -0.016941905, z: 0.0031465732}
 --- !u!1 &5567554393158463065
 GameObject:
   m_ObjectHideFlags: 0
