@@ -89,7 +89,7 @@ public class PaintballGun : MonoBehaviour
         _isCharging = false;
         chargeFX.Stop();
         gunModel.localScale = Vector3.one; // HERE
-        //gunInterrupt.Post(gameObject);
+        gunInterrupt.Post(gameObject);
         gunInterruptB.Post(gameObject);
     }
 
@@ -108,7 +108,7 @@ public class PaintballGun : MonoBehaviour
 
         chargeFX.Stop();
         gunModel.localScale = Vector3.one; // HERE
-        //gunRelease.Post(gameObject);
+        gunRelease.Post(gameObject);
         gunSequenceB.Post(gameObject);
 
         SpawnPaintBall(finalForce);
@@ -132,7 +132,7 @@ public class PaintballGun : MonoBehaviour
         _chargeStartTime = Time.time;
 
         chargeFX.Play();
-        //gunBegin.Post(gameObject);
+        gunBegin.Post(gameObject);
         gunSequenceB.Post(gameObject);
     }
 }
