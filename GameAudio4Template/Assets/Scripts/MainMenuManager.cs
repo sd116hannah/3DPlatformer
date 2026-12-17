@@ -12,6 +12,7 @@ public class MainMenuManager : MonoBehaviour
 
     public void LoadMainGame()
     {
+        AkSoundEngine.StopAll();
         SceneManager.LoadScene("Main");
     }
 

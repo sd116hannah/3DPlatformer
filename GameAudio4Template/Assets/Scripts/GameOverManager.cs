@@ -11,6 +11,7 @@ public class GameOverManager : MonoBehaviour
 
     public void LoadGame()
     {
+        AkSoundEngine.StopAll();
         SceneManager.LoadScene("Main");
     }
 }

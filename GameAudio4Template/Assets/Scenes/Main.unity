@@ -6542,12 +6542,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4e162f3424a194409f7b20810781f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHits: 1
-  points: 10
-  flashDuration: 0.1
-  onDown:
-    m_PersistentCalls:
-      m_Calls: []
   MovingPlatform:
     idInternal: 0
     valueGuidInternal: 
@@ -7173,8 +7167,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1256320986}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &625040492
@@ -10494,7 +10487,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1256320985}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -10516,7 +10509,7 @@ Transform:
   - {fileID: 1634304455}
   - {fileID: 728900980}
   - {fileID: 635559333}
-  m_Father: {fileID: 621691206}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1314320128
 GameObject:
@@ -10824,12 +10817,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4e162f3424a194409f7b20810781f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHits: 1
-  points: 10
-  flashDuration: 0.1
-  onDown:
-    m_PersistentCalls:
-      m_Calls: []
   MovingPlatform:
     idInternal: 0
     valueGuidInternal: 
@@ -11574,12 +11561,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4e162f3424a194409f7b20810781f51, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxHits: 1
-  points: 10
-  flashDuration: 0.1
-  onDown:
-    m_PersistentCalls:
-      m_Calls: []
   MovingPlatform:
     idInternal: 0
     valueGuidInternal: 
@@ -11993,7 +11974,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targetPrefabs:
   - {fileID: 1741637900120540381, guid: 5637475732d5490408aa0fbb375dc543, type: 3}
-  - {fileID: 5878543808147499601, guid: c9b45eebccd0e484c91c09dd507e75f3, type: 3}
+  - {fileID: 0}
   - {fileID: 8785604947879790615, guid: a41a62b1188fc3448b0a2b9210022588, type: 3}
   areaSize: {x: 1.75, y: 1.59, z: 4.73}
   minSpacing: 1
@@ -14681,3 +14662,4 @@ SceneRoots:
   - {fileID: 553353932}
   - {fileID: 1252649730}
   - {fileID: 621691206}
+  - {fileID: 1256320986}

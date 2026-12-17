@@ -44,16 +44,19 @@ public class GameManager : MonoBehaviour
 
     public void OpenSceneLose()
     {
+        AkSoundEngine.StopAll();
         SceneManager.LoadScene("GameOver");
     }
 
     public void OpenSceneWon()
     {
+        AkSoundEngine.StopAll();
         SceneManager.LoadScene("GameWon");
     }
 
     public void Reset()
     {
+        AkSoundEngine.StopAll();
         SceneManager.LoadScene("MainMenu");
     }
 }
