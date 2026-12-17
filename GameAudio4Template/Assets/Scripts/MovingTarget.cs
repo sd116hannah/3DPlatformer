@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MovingTarget : Target
+public class MovingTarget : MonoBehaviour
 {
     public AK.Wwise.Event MovingPlatform;
 
@@ -20,17 +20,12 @@ public class MovingTarget : Target
 
     public void Start() {
         MovingPlatform.Post(gameObject);
-    }
-
-    protected override void Awake()
-    {
-        base.Awake();
 
          _startPosition = transform.position;
         _timeOffset = Random.Range(0f, 10f);
     }
     
-    protected override void Move()
+    public void Update()
     {
         float offset = Mathf.Sin((Time.time + _timeOffset) * slideSpeed) * slideDistance;
         Vector3 direction = moveForwardBack ? transform.forward : transform.right;
