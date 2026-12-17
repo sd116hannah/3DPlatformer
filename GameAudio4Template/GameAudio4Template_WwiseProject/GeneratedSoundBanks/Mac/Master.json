@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{C40B7DE8-A52D-CB35-0500-1424EAB698F2}",
+    "Hash": "{1D42EE82-6C26-1EFA-17F6-E26897713102}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -64,6 +64,14 @@
       "CachePath": "06/{0604CB38-2F7F-BD12-EF06-3232880B0263}.wem"
      },
      {
+      "Id": "382569074",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MainMenu_Music.wav",
+      "CachePath": "CD/{CDCA3278-3EFC-DDCD-F85C-DD4710DF6877}.wem"
+     },
+     {
       "Id": "418233594",
       "Language": "SFX",
       "Streaming": "false",
@@ -86,6 +94,14 @@
       "Location": "Memory",
       "ShortName": "System Burn.wav",
       "CachePath": "81/{815CEC2C-4808-6313-CEE9-88CE92AB4F96}.wem"
+     },
+     {
+      "Id": "571540383",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Win_Music.wav",
+      "CachePath": "D9/{D956EAF2-C1DB-61AA-EA6B-2C87004E1C3F}.wem"
      },
      {
       "Id": "593024384",
@@ -277,6 +293,18 @@
       ]
      },
      {
+      "Id": "1006158006",
+      "Name": "Play_Main_Menu_Music_Playlist",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Main_Menu_Music_Playlist",
+      "GUID": "{06AB0DB3-96FD-414D-AFFD-08EA70E44FDB}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "382569074"
+       }
+      ]
+     },
+     {
       "Id": "2794454978",
       "Name": "Play_Moving_Platform",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Play_Moving_Platform",
@@ -421,6 +449,18 @@
       "MediaRefs": [
        {
         "Id": "185282377"
+       }
+      ]
+     },
+     {
+      "Id": "567309981",
+      "Name": "Play_Win_Music_Playlist",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Win_Music_Playlist",
+      "GUID": "{6BD33CF6-1E6B-4767-A7A3-FB29D033200C}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "571540383"
        }
       ]
      },
@@ -578,6 +618,6 @@
     ]
    }
   ],
-  "FileHash": "{037DC54B-6794-AAC8-4718-E5F746290E7D}"
+  "FileHash": "{9810FEB3-9407-417F-AB77-2F0826209EB5}"
  }
 }

@@ -17,6 +17,7 @@ namespace AK
         static const AkUniqueID PLAY_AMBIENCE = 278617630U;
         static const AkUniqueID PLAY_AMBIENCE_WIND = 1913801107U;
         static const AkUniqueID PLAY_COLLECTIBLE = 661747096U;
+        static const AkUniqueID PLAY_MAIN_MENU_MUSIC_PLAYLIST = 1006158006U;
         static const AkUniqueID PLAY_MOVING_PLATFORM = 2794454978U;
         static const AkUniqueID PLAY_MUSIC_SWITCH = 1228139402U;
         static const AkUniqueID PLAY_PAINTBALL_IMPACT = 4268542554U;
@@ -25,6 +26,7 @@ namespace AK
         static const AkUniqueID PLAY_TARGET_SPAWN = 1211571053U;
         static const AkUniqueID PLAY_UI_CLICK = 1749424733U;
         static const AkUniqueID PLAY_WAVES = 374167564U;
+        static const AkUniqueID PLAY_WIN_MUSIC_PLAYLIST = 567309981U;
         static const AkUniqueID PLAYER_LAND = 3629196698U;
         static const AkUniqueID STOP_AMBIENCE = 2477713992U;
         static const AkUniqueID THUNDERSHOTA_BEGIN = 1553148048U;
