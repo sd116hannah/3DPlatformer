@@ -359,7 +359,7 @@ MonoBehaviour:
     ParentPath: Events\Cool Tideway Game
     guid: ec0b7301b7d4384fac7eca010d2a047f
     GuidInternal: 
-    m_lastTime: -8584042117828889734
+    m_lastTime: -8584040574993063506
     List:
     - name: Music
       guid: 8e7654e089989541bb88129b6ce96a8a
@@ -412,6 +412,26 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 1.4597917
       minDuration: 1.4597917
+    - name: Play_Main_Menu_Music_Playlist
+      guid: b30dab06fd964d41affd08ea70e44fdb
+      id: 1006158006
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
+      - ElementName: Play_Main_Menu_Music_Playlist
+        ObjectType: 3
+        guid: b30dab06fd964d41affd08ea70e44fdb
+      Path: Events\Cool Tideway Game\Music\Play_Main_Menu_Music_Playlist
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
     - name: Play_Moving_Platform
       guid: c09667cc0a03714298609371c9c38d17
       id: 2794454978
@@ -531,6 +551,26 @@ MonoBehaviour:
         ObjectType: 3
         guid: 2125cd5e66ca3843bfd82a5a6075bf1d
       Path: Events\Cool Tideway Game\Play_Waves
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Play_Win_Music_Playlist
+      guid: f63cd36b6b1e6747a7a3fb29d033200c
+      id: 567309981
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
+      - ElementName: Play_Win_Music_Playlist
+        ObjectType: 3
+        guid: f63cd36b6b1e6747a7a3fb29d033200c
+      Path: Events\Cool Tideway Game\Music\Play_Win_Music_Playlist
       maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
@@ -679,7 +719,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: d87f27d9e068ac4bbcdc4615d4645d88
     GuidInternal: 
-    m_lastTime: -8584042105119716309
+    m_lastTime: -8584040574992991937
     List:
     - name: JumpPad_Bounce
       guid: f2b1c2dd1ff204418aa5e2430facc300
@@ -1214,7 +1254,7 @@ MonoBehaviour:
     m_lastTime: -8584046437822760604
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f000000110000001200000013000000140000001700000018000000190000001a0000001b0000001c0000001e0000001f0000002000000021000000220000002300000024000000250000002600000028000000290000002a0000002b0000002c0000002e0000005a00000096670300a9750300
+  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f000000110000001200000013000000140000001700000018000000190000001a0000001b0000001c0000001e0000001f0000002000000021000000220000002300000024000000250000002600000028000000290000002a0000002b0000002c0000002e0000005a00000015010000160100001701000096670300a9750300
   AutoSyncSelection: 0
   autoPopulateEnabled: 1
   currentDataSource: 0

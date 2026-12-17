@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}" SchemaVersion="123" RootDocumentID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}" ParentDocumentID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}">
+	<InteractiveMusic>
+		<WorkUnit Name="Win Music" ID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}" OwnerID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}" PersistMode="Nested">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="13"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<MusicPlaylistContainer Name="Win Music Playlist" ID="{47052152-D538-4383-8329-3063ACE75530}" ShortID="487443234">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+						</Reference>
+						<Reference Name="PlaylistRoot">
+							<Custom>
+								<MusicPlaylistItem Name="" ID="{02EA1A9D-0BC1-488E-A463-9C003D6D788D}" ShortID="640263906">
+									<PropertyList>
+										<Property Name="LoopCount" Type="int16" Value="0"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicPlaylistItem Name="" ID="{C4E5142E-930A-41E0-A062-FB44F21C979C}" ShortID="535099205">
+											<PropertyList>
+												<Property Name="LoopCount" Type="int16" Value="0"/>
+												<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Segment">
+													<ObjectRef Name="Win_Music" ID="{BC312FEF-C09C-4C31-9DF7-935A13055F63}" WorkUnitID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}"/>
+												</Reference>
+											</ReferenceList>
+										</MusicPlaylistItem>
+									</ChildrenList>
+								</MusicPlaylistItem>
+							</Custom>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{CD1D282F-E026-4287-B9F5-84EE5E799281}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{69F012B8-FBBC-4A62-B9BD-A94E8E66EF8E}">
+											<TransitionInfo/>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicSegment Name="Win_Music" ID="{BC312FEF-C09C-4C31-9DF7-935A13055F63}" ShortID="717734783">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="13"/>
+								<Property Name="EndPosition" Type="Real64" Value="112727.270833333"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicTrack Name="Win_Music" ID="{9017D29B-69C4-40F5-8683-D17EFFB8E816}" ShortID="905309712">
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+										</Reference>
+										<Reference Name="TransitionRoot">
+											<Custom>
+												<MusicTransition Name="Root" ID="{28C9B3CC-3DD8-47DC-92A0-F7316EC69C38}">
+													<PropertyList>
+														<Property Name="IsFolder" Type="bool" Value="True"/>
+													</PropertyList>
+													<TransitionInfo/>
+												</MusicTransition>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Win_Music" ID="{91394398-419D-4499-9BDF-01011D77CDDA}">
+											<Language>SFX</Language>
+											<AudioFile>Win_Music.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="571540383"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Sequences">
+											<Reference>
+												<Local>
+													<MusicTrackSequence Name="" ID="{685E92ED-7E89-4CF9-B1B1-EC131CA2B99D}">
+														<ObjectLists>
+															<ObjectList Name="Clips">
+																<Reference>
+																	<Local>
+																		<MusicClip Name="Win_Music" ID="{47641EB3-30BF-4F02-A8C8-5C414F5B42F9}">
+																			<PropertyList>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="112727.270833333"/>
+																				<Property Name="FadeInMode" Type="int16" Value="0"/>
+																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																			</PropertyList>
+																			<AudioSourceRef Name="Win_Music" ID="{91394398-419D-4499-9BDF-01011D77CDDA}"/>
+																		</MusicClip>
+																	</Local>
+																</Reference>
+															</ObjectList>
+														</ObjectLists>
+													</MusicTrackSequence>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicTrack>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Cues">
+									<Reference>
+										<Local>
+											<MusicCue Name="Entry Cue" ID="{AC583934-D2F4-497A-B217-9F1C5489EFD2}">
+												<PropertyList>
+													<Property Name="TimeMs" Type="Real64" Value="7255.02681561993"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<MusicCue Name="Exit Cue" ID="{A7C90EDF-653C-4F45-B0FE-6603A4445A3E}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="1"/>
+													<Property Name="TimeMs" Type="Real64" Value="36358.1942266238"/>
+												</PropertyList>
+											</MusicCue>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicSegment>
+					</ChildrenList>
+				</MusicPlaylistContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</InteractiveMusic>
+</WwiseDocument>

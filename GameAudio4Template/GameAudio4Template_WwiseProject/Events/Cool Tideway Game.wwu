@@ -223,7 +223,29 @@
 								<Action Name="" ID="{91543A09-CF1F-4B56-BE71-EB2A72500384}" ShortID="383188864">
 									<ReferenceList>
 										<Reference Name="Target">
-											<ObjectRef Name="Music Switch" ID="{FCB868EC-5270-48A1-9AFB-11301E20C593}" WorkUnitID="{2C00E33B-FF6C-4758-8B3A-97970C13F4A4}"/>
+											<ObjectRef Name="Music Switch" ID="{FCB868EC-5270-48A1-9AFB-11301E20C593}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Main_Menu_Music_Playlist" ID="{06AB0DB3-96FD-414D-AFFD-08EA70E44FDB}">
+							<ChildrenList>
+								<Action Name="" ID="{401BF8A5-5FD1-4FDF-8159-9150DE711BB4}" ShortID="357278804">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Main Menu Music Playlist" ID="{C2A28538-8307-4275-8BEE-5FB75FF1DE19}" WorkUnitID="{6E2DF9EB-56AD-4A69-B16A-8994413BF4D1}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Win_Music_Playlist" ID="{6BD33CF6-1E6B-4767-A7A3-FB29D033200C}">
+							<ChildrenList>
+								<Action Name="" ID="{BC7B7ECB-AB3B-48AD-950E-AB482D2B610D}" ShortID="11601724">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Win Music Playlist" ID="{47052152-D538-4383-8329-3063ACE75530}" WorkUnitID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>
