@@ -17,9 +17,10 @@ namespace AK
         static const AkUniqueID PLAY_AMBIENCE = 278617630U;
         static const AkUniqueID PLAY_AMBIENCE_WIND = 1913801107U;
         static const AkUniqueID PLAY_COLLECTIBLE = 661747096U;
+        static const AkUniqueID PLAY_GAMEPLAY_MUSIC_SWITCH = 3847527849U;
+        static const AkUniqueID PLAY_LOSE_MUSIC_PLAYLIST = 3110276302U;
         static const AkUniqueID PLAY_MAIN_MENU_MUSIC_PLAYLIST = 1006158006U;
         static const AkUniqueID PLAY_MOVING_PLATFORM = 2794454978U;
-        static const AkUniqueID PLAY_MUSIC_SWITCH = 1228139402U;
         static const AkUniqueID PLAY_PAINTBALL_IMPACT = 4268542554U;
         static const AkUniqueID PLAY_SPATIALAUDIO = 1887133776U;
         static const AkUniqueID PLAY_TARGET_HIT = 2284489407U;
@@ -114,7 +115,9 @@ namespace AK
         static const AkUniqueID MASTER_AUDIO_BUS = 3803692087U;
         static const AkUniqueID MUSIC = 3991942870U;
         static const AkUniqueID MUSIC_GAMEPLAY = 620878633U;
+        static const AkUniqueID MUSIC_LOSE = 3736367630U;
         static const AkUniqueID MUSIC_MENU = 1598298728U;
+        static const AkUniqueID MUSIC_WIN = 2682680661U;
         static const AkUniqueID PAINTBALL_IMPACT = 3075635753U;
         static const AkUniqueID SFX = 393239870U;
         static const AkUniqueID SFX_COLLECTIBLE = 2699936517U;

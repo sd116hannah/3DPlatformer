@@ -6,7 +6,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	661747096	Play_Collectible			\Cool Tideway Game\Play_Collectible	
 	1006158006	Play_Main_Menu_Music_Playlist			\Cool Tideway Game\Music\Play_Main_Menu_Music_Playlist	
 	1211571053	Play_Target_Spawn			\Cool Tideway Game\Play_Target_Spawn	
-	1228139402	Play_Music_Switch			\Cool Tideway Game\Music\Play_Music_Switch	
 	1553148048	ThunderShotA_Begin			\Cool Tideway Game\ThunderShotA\ThunderShotA_Begin	
 	1749424733	Play_UI_Click			\Cool Tideway Game\Play_UI_Click	
 	1763899454	ThunderShotA_Interrupt			\Cool Tideway Game\ThunderShotA\ThunderShotA_Interrupt	
@@ -17,7 +16,9 @@ Event	ID	Name			Wwise Object Path	Notes
 	2469054401	ThunderShotB_PlaySequence			\Cool Tideway Game\ThunderShotB\ThunderShotB_PlaySequence	
 	2477713992	Stop_Ambience			\Default Work Unit\Stop_Ambience	
 	2794454978	Play_Moving_Platform			\Cool Tideway Game\Play_Moving_Platform	
+	3110276302	Play_Lose_Music_Playlist			\Cool Tideway Game\Music\Play_Lose_Music_Playlist	
 	3629196698	Player_Land			\Default Work Unit\Player_Land	
+	3847527849	Play_Gameplay_Music_Switch			\Cool Tideway Game\Music\Play_Gameplay_Music_Switch	
 	4175013913	ThunderShotB_Interrupt			\Cool Tideway Game\ThunderShotB\ThunderShotB_Interrupt	
 	4268542554	Play_Paintball_Impact			\Cool Tideway Game\Play_Paintball_Impact	
 
@@ -47,11 +48,12 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	185282377	Waves	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\E2\{E29FCE17-011D-6FB9-22D8-63C857274009}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Ambience\Waves		3451592
 	240525359	Wood_Creak_01	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\BB\{BBF6ADD5-3C52-2575-A565-ACADFD404478}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Moving Platform\Wood_Creaks\Wood_Creak_01		528672
 	300172902	ThunderShot_Hold	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\D0\{D0668164-059D-ED59-85C8-A824FBF01922}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Weapon_Fire\ThunderShotB\ThunderShotB_PressHold\ThunderShot_Hold		1443650
+	333385280	Lose_Music	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\CC\{CCD74E0A-90C6-16A0-55FB-E7AB4AFF62C4}.wem		\Interactive Music Hierarchy\Cool Tideway Game\Lose Music\Lose Music Playlist\Lose_Music\Lose_Music		1106016
 	339588708	Wind_Low	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\06\{0604CB38-2F7F-BD12-EF06-3232880B0263}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Ambience\Ambience_Wind\Wind_Low		2402544
 	382569074	MainMenu_Music	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\CD\{CDCA3278-3EFC-DDCD-F85C-DD4710DF6877}.wem		\Interactive Music Hierarchy\Cool Tideway Game\Main Menu Music\Main Menu Music Playlist\MainMenu_Music\MainMenu_Music		18432096
 	418233594	PaintballImpact_01	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\E0\{E07F9272-474B-BF4C-3DFD-5ED0815ED2E4}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Paintball Impact\PaintballImpact_01		80176
 	425823059	TargetHit_02	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\77\{77F57411-846B-45F7-7F78-C627732E930C}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Target Hit\TargetHit_02		88184
-	535121746	Music_Platform2	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\81\{815CEC2C-4808-6313-CEE9-88CE92AB4F96}.wem		\Interactive Music Hierarchy\Cool Tideway Game\Gameplay Music\Music Switch\Music_Platform_2\Music_Platform2\Music_Platform2		30346384
+	535121746	Music_Platform1	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\81\{815CEC2C-4808-6313-CEE9-88CE92AB4F96}.wem		\Interactive Music Hierarchy\Cool Tideway Game\Gameplay Music\Music Switch\Music_Platform_1\Music_Platform1\Music_Platform1		30346384
 	571540383	Win_Music	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\D9\{D956EAF2-C1DB-61AA-EA6B-2C87004E1C3F}.wem		\Interactive Music Hierarchy\Cool Tideway Game\Win Music\Win Music Playlist\Win_Music\Win_Music		21644164
 	593024384	Low_Whoosh_01	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\71\{71A5A26D-2629-9879-4A2E-9C03F844E788}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Moving Platform\Low_Whooshes\Low_Whoosh_01		528672
 	598481340	PaintballImpact_02	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\FD\{FDA32B80-C85B-047C-EE19-94DD5D12A5D4}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Paintball Impact\PaintballImpact_02		88184

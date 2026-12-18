@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{7761EA6F-0F17-D3B0-E999-24A3D5CB7330}",
+    "Hash": "{CD94B4EA-502E-EDBC-5E3A-732FCB02BE34}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -94,6 +94,12 @@
       "GUID": "{4B36A71B-976E-4AAE-BBF4-60EBC81791D9}"
      },
      {
+      "Id": "2682680661",
+      "Name": "Music_Win",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Music_Win",
+      "GUID": "{9A4DDD3A-62CE-4174-9048-B5AECA4ADAC7}"
+     },
+     {
       "Id": "2699936517",
       "Name": "SFX_Collectible",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Collectible",
@@ -116,6 +122,12 @@
       "Name": "Paintball_Impact",
       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Paintball_Impact",
       "GUID": "{89D88F18-F1A2-4A06-99AD-A04411078BA2}"
+     },
+     {
+      "Id": "3736367630",
+      "Name": "Music_Lose",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Music_Lose",
+      "GUID": "{7D97DF68-28D2-4223-B048-DEED0FB199A9}"
      },
      {
       "Id": "3803692087",
@@ -293,6 +305,6 @@
     ]
    }
   ],
-  "FileHash": "{BDCC54C5-86B0-4698-065C-9A4487525FBB}"
+  "FileHash": "{C2A6E1D1-8A70-C116-8E3D-DF9BB61E0391}"
  }
 }

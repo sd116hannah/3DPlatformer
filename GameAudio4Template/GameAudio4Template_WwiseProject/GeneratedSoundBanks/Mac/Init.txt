@@ -25,10 +25,12 @@ Audio Bus	ID	Name			Wwise Object Path	Notes
 	1598298728	Music_Menu			\Default Work Unit\Master Audio Bus\Music\Music_Menu	
 	1850590370	SFX_MovingPlatform			\Default Work Unit\Master Audio Bus\SFX\SFX_MovingPlatform	
 	2624074123	SFX_Enemies			\Default Work Unit\Master Audio Bus\SFX\SFX_Enemies	
+	2682680661	Music_Win			\Default Work Unit\Master Audio Bus\Music\Music_Win	
 	2699936517	SFX_Collectible			\Default Work Unit\Master Audio Bus\SFX\SFX_Collectible	
 	3041765381	SFX_Weapon			\Default Work Unit\Master Audio Bus\SFX\SFX_Weapon	
 	3050876598	SFX_Target			\Default Work Unit\Master Audio Bus\SFX\SFX_Target	
 	3075635753	Paintball_Impact			\Default Work Unit\Master Audio Bus\SFX\Paintball_Impact	
+	3736367630	Music_Lose			\Default Work Unit\Master Audio Bus\Music\Music_Lose	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 	3991942870	Music			\Default Work Unit\Master Audio Bus\Music	
 

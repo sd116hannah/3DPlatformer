@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{1D42EE82-6C26-1EFA-17F6-E26897713102}",
+    "Hash": "{45FA1455-A771-ED5C-54B4-2D9444B3D0BE}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -54,6 +54,14 @@
       "Location": "Memory",
       "ShortName": "ThunderShot_Hold.wav",
       "CachePath": "D0/{D0668164-059D-ED59-85C8-A824FBF01922}.wem"
+     },
+     {
+      "Id": "333385280",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Lose_Music.wav",
+      "CachePath": "CC/{CCD74E0A-90C6-16A0-55FB-E7AB4AFF62C4}.wem"
      },
      {
       "Id": "339588708",
@@ -293,6 +301,68 @@
       ]
      },
      {
+      "Id": "3847527849",
+      "Name": "Play_Gameplay_Music_Switch",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Gameplay_Music_Switch",
+      "GUID": "{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2724869341",
+         "Id": "1989136619",
+         "GUID": "{4513250E-B0C5-4242-9CFF-41160EEAF344}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "535121746"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2724869341",
+         "Id": "1989136617",
+         "GUID": "{666B9EFE-A86A-482C-80F2-821E71767929}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "535121746"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2724869341",
+         "Id": "1989136618",
+         "GUID": "{AF392A0B-97D6-4E59-96DD-FAB81C31E080}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "535121746"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "3110276302",
+      "Name": "Play_Lose_Music_Playlist",
+      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Lose_Music_Playlist",
+      "GUID": "{F540B3DF-E7F0-453B-BBDD-815DD46E5C28}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.8760984",
+      "DurationMax": "3.8760984",
+      "MediaRefs": [
+       {
+        "Id": "333385280"
+       }
+      ]
+     },
+     {
       "Id": "1006158006",
       "Name": "Play_Main_Menu_Music_Playlist",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Main_Menu_Music_Playlist",
@@ -326,41 +396,6 @@
        },
        {
         "Id": "670305687"
-       }
-      ]
-     },
-     {
-      "Id": "1228139402",
-      "Name": "Play_Music_Switch",
-      "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Music_Switch",
-      "GUID": "{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}",
-      "DurationType": "Infinite",
-      "SwitchContainers": [
-       {
-        "SwitchValue": {
-         "GroupType": "Switch",
-         "GroupId": "2724869341",
-         "Id": "1989136619",
-         "GUID": "{4513250E-B0C5-4242-9CFF-41160EEAF344}"
-        },
-        "MediaRefs": [
-         {
-          "Id": "535121746"
-         }
-        ]
-       },
-       {
-        "SwitchValue": {
-         "GroupType": "Switch",
-         "GroupId": "2724869341",
-         "Id": "1989136618",
-         "GUID": "{AF392A0B-97D6-4E59-96DD-FAB81C31E080}"
-        },
-        "MediaRefs": [
-         {
-          "Id": "535121746"
-         }
-        ]
        }
       ]
      },
@@ -456,7 +491,7 @@
       "Id": "567309981",
       "Name": "Play_Win_Music_Playlist",
       "ObjectPath": "\\Events\\Cool Tideway Game\\Music\\Play_Win_Music_Playlist",
-      "GUID": "{6BD33CF6-1E6B-4767-A7A3-FB29D033200C}",
+      "GUID": "{FB9FC62D-2290-4C2E-A3C6-79C0603C54B3}",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -618,6 +653,6 @@
     ]
    }
   ],
-  "FileHash": "{79768D28-3D38-6FB6-4FFA-BE7967C01099}"
+  "FileHash": "{3FC79A5F-36B3-06A2-3A80-D6E50A9E8A27}"
  }
 }
