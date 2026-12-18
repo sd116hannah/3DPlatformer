@@ -105,11 +105,72 @@
 																	<Local>
 																		<MusicClip Name="Win_Music" ID="{47641EB3-30BF-4F02-A8C8-5C414F5B42F9}">
 																			<PropertyList>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="112727.270833333"/>
-																				<Property Name="FadeInMode" Type="int16" Value="0"/>
-																				<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																				<Property Name="BeginTrimOffset" Type="Real64" Value="7250.94777840308"/>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="36359.3753864515"/>
+																				<Property Name="FadeInDuration" Type="Real64" Value="328.282601038315"/>
+																				<Property Name="FadeOutDuration" Type="Real64" Value="736.900835615805"/>
+																				<Property Name="PlayAt" Type="Real64" Value="-7250.94777840308"/>
 																			</PropertyList>
 																			<AudioSourceRef Name="Win_Music" ID="{91394398-419D-4499-9BDF-01011D77CDDA}"/>
+																			<PropertyCurveList>
+																				<PropertyCurve PropertyName="Highpass">
+																					<Curve Name="" ID="{1CE30272-79C4-4BB1-B0B3-AED5585F5F0A}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="1"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>7.25095</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>36.35938</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																				<PropertyCurve PropertyName="Lowpass">
+																					<Curve Name="" ID="{086A32B7-3D1B-4C58-8314-C360768B594F}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="1"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>7.25095</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>36.35938</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																				<PropertyCurve PropertyName="Volume">
+																					<Curve Name="" ID="{AF4BC8BE-0FF0-4629-81E4-D85523087B5D}">
+																						<PropertyList>
+																							<Property Name="Flags" Type="int32" Value="3"/>
+																						</PropertyList>
+																						<PointList>
+																							<Point>
+																								<XPos>7.25095</XPos>
+																								<YPos>0</YPos>
+																								<Flags>5</Flags>
+																							</Point>
+																							<Point>
+																								<XPos>36.35938</XPos>
+																								<YPos>0</YPos>
+																								<Flags>37</Flags>
+																							</Point>
+																						</PointList>
+																					</Curve>
+																				</PropertyCurve>
+																			</PropertyCurveList>
 																		</MusicClip>
 																	</Local>
 																</Reference>
@@ -126,11 +187,7 @@
 								<ObjectList Name="Cues">
 									<Reference>
 										<Local>
-											<MusicCue Name="Entry Cue" ID="{AC583934-D2F4-497A-B217-9F1C5489EFD2}">
-												<PropertyList>
-													<Property Name="TimeMs" Type="Real64" Value="7255.02681561993"/>
-												</PropertyList>
-											</MusicCue>
+											<MusicCue Name="Entry Cue" ID="{AC583934-D2F4-497A-B217-9F1C5489EFD2}"/>
 										</Local>
 									</Reference>
 									<Reference>
@@ -138,7 +195,7 @@
 											<MusicCue Name="Exit Cue" ID="{A7C90EDF-653C-4F45-B0FE-6603A4445A3E}">
 												<PropertyList>
 													<Property Name="CueType" Type="int16" Value="1"/>
-													<Property Name="TimeMs" Type="Real64" Value="36358.1942266238"/>
+													<Property Name="TimeMs" Type="Real64" Value="29039.9780061906"/>
 												</PropertyList>
 											</MusicCue>
 										</Local>

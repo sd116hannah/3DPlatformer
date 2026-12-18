@@ -240,9 +240,9 @@
 								</Action>
 							</ChildrenList>
 						</Event>
-						<Event Name="Play_Win_Music_Playlist" ID="{6BD33CF6-1E6B-4767-A7A3-FB29D033200C}">
+						<Event Name="Play_Win_Music_Playlist" ID="{FB9FC62D-2290-4C2E-A3C6-79C0603C54B3}">
 							<ChildrenList>
-								<Action Name="" ID="{BC7B7ECB-AB3B-48AD-950E-AB482D2B610D}" ShortID="11601724">
+								<Action Name="" ID="{E8ABCBB3-F76A-48E2-A6F9-9E60177B9836}" ShortID="833918215">
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="Win Music Playlist" ID="{47052152-D538-4383-8329-3063ACE75530}" WorkUnitID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}"/>
