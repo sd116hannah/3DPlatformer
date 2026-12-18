@@ -12,6 +12,11 @@ public class PlatformAudio : MonoBehaviour
 
     private static bool _started = false;
 
+    private void Awake()
+    {
+        _started = false;
+    }
+
     private void OnTriggerEnter(Collider collider)
     {
         if (collider.gameObject.tag == "Player")
