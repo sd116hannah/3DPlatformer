@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{86F81FF9-4CD8-C206-0ACE-90D801B1F195}",
+    "Hash": "{BC2BA28B-E441-B15F-5EFD-51BAC91713C9}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -181,6 +181,12 @@
       "Name": "JumpPadCounter",
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\JumpPadCounter",
       "GUID": "{BB1594C0-E321-43CE-AC8F-133E124C707B}"
+     },
+     {
+      "Id": "3494343696",
+      "Name": "PauseMenu",
+      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\PauseMenu",
+      "GUID": "{A0AF9E18-C5A9-4C57-AA93-4A1A2CB81E94}"
      }
     ],
     "StateGroups": [
@@ -305,6 +311,6 @@
     ]
    }
   ],
-  "FileHash": "{FE53B3A2-F312-AA9C-3232-D0BE5C0D4818}"
+  "FileHash": "{29FCC4C2-9820-FCB3-8ED8-42CA3D5B65C9}"
  }
 }
