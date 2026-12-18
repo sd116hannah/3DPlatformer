@@ -218,7 +218,7 @@
 				</Event>
 				<Folder Name="Music" ID="{E054768E-9889-4195-BB88-129B6CE96A8A}" ShortID="396294874">
 					<ChildrenList>
-						<Event Name="Play_Music_Switch" ID="{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}">
+						<Event Name="Play_Gameplay_Music_Switch" ID="{F09CB9DF-83EC-4DF2-9DCC-C84E0F0A6248}">
 							<ChildrenList>
 								<Action Name="" ID="{91543A09-CF1F-4B56-BE71-EB2A72500384}" ShortID="383188864">
 									<ReferenceList>
@@ -246,6 +246,17 @@
 									<ReferenceList>
 										<Reference Name="Target">
 											<ObjectRef Name="Win Music Playlist" ID="{47052152-D538-4383-8329-3063ACE75530}" WorkUnitID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Lose_Music_Playlist" ID="{F540B3DF-E7F0-453B-BBDD-815DD46E5C28}">
+							<ChildrenList>
+								<Action Name="" ID="{986590B6-42BA-4882-B53B-28C0690BE527}" ShortID="154989646">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Lose Music Playlist" ID="{EBEB0BD1-5C14-4738-9435-6CAC3F3E0CB5}" WorkUnitID="{4CEE6E34-2993-4859-ACDA-A5FD7B8378EF}"/>
 										</Reference>
 									</ReferenceList>
 								</Action>

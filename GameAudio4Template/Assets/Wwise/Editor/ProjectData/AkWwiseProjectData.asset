@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 16f0315577fc3b40b00198fe273d40fd
     GuidInternal: 
-    m_lastTime: -8584042095403909662
+    m_lastTime: -8584040528891914178
     List:
     - name: Ambience
       guid: 1d9f6902a2b8474e9ff56aa7c50d6507
@@ -108,6 +108,26 @@ MonoBehaviour:
         ObjectType: 2
         guid: bdba7e4dc1405d44a931762fdd0155a6
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Music\Music_Gameplay
+    - name: Music_Lose
+      guid: 68df977dd2282342b048deed0fb199a9
+      id: 3736367630
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Music
+        ObjectType: 2
+        guid: 7c25dbb06e528844999fcb265df3241b
+      - ElementName: Music_Lose
+        ObjectType: 2
+        guid: 68df977dd2282342b048deed0fb199a9
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Music\Music_Lose
     - name: Music_Menu
       guid: 9dad4a9a7290344188e666c3d12a5328
       id: 1598298728
@@ -128,6 +148,26 @@ MonoBehaviour:
         ObjectType: 2
         guid: 9dad4a9a7290344188e666c3d12a5328
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Music\Music_Menu
+    - name: Music_Win
+      guid: 3add4d9ace6274419048b5aeca4adac7
+      id: 2682680661
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Music
+        ObjectType: 2
+        guid: 7c25dbb06e528844999fcb265df3241b
+      - ElementName: Music_Win
+        ObjectType: 2
+        guid: 3add4d9ace6274419048b5aeca4adac7
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Music\Music_Win
     - name: Paintball_Impact
       guid: 188fd889a2f1064a99ada04411078ba2
       id: 3075635753
@@ -359,7 +399,7 @@ MonoBehaviour:
     ParentPath: Events\Cool Tideway Game
     guid: ec0b7301b7d4384fac7eca010d2a047f
     GuidInternal: 
-    m_lastTime: -8584040546932318862
+    m_lastTime: -8584040485528814198
     List:
     - name: Music
       guid: 8e7654e089989541bb88129b6ce96a8a
@@ -412,6 +452,46 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: 1.4597917
       minDuration: 1.4597917
+    - name: Play_Gameplay_Music_Switch
+      guid: dfb99cf0ec83f24d9dccc84e0f0a6248
+      id: 3847527849
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
+      - ElementName: Play_Gameplay_Music_Switch
+        ObjectType: 3
+        guid: dfb99cf0ec83f24d9dccc84e0f0a6248
+      Path: Events\Cool Tideway Game\Music\Play_Gameplay_Music_Switch
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Play_Lose_Music_Playlist
+      guid: dfb340f5f0e73b45bbdd815dd46e5c28
+      id: 3110276302
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: ec0b7301b7d4384fac7eca010d2a047f
+      - ElementName: Music
+        ObjectType: 4
+        guid: 8e7654e089989541bb88129b6ce96a8a
+      - ElementName: Play_Lose_Music_Playlist
+        ObjectType: 3
+        guid: dfb340f5f0e73b45bbdd815dd46e5c28
+      Path: Events\Cool Tideway Game\Music\Play_Lose_Music_Playlist
+      maxAttenuation: 0
+      maxDuration: 3.8760984
+      minDuration: 3.8760984
     - name: Play_Main_Menu_Music_Playlist
       guid: b30dab06fd964d41affd08ea70e44fdb
       id: 1006158006
@@ -447,26 +527,6 @@ MonoBehaviour:
         guid: c09667cc0a03714298609371c9c38d17
       Path: Events\Cool Tideway Game\Play_Moving_Platform
       maxAttenuation: 10
-      maxDuration: 0
-      minDuration: 0
-    - name: Play_Music_Switch
-      guid: dfb99cf0ec83f24d9dccc84e0f0a6248
-      id: 1228139402
-      PathAndIcons:
-      - ElementName: Events
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Cool Tideway Game
-        ObjectType: 12
-        guid: ec0b7301b7d4384fac7eca010d2a047f
-      - ElementName: Music
-        ObjectType: 4
-        guid: 8e7654e089989541bb88129b6ce96a8a
-      - ElementName: Play_Music_Switch
-        ObjectType: 3
-        guid: dfb99cf0ec83f24d9dccc84e0f0a6248
-      Path: Events\Cool Tideway Game\Music\Play_Music_Switch
-      maxAttenuation: 0
       maxDuration: 0
       minDuration: 0
     - name: Play_Paintball_Impact
@@ -719,7 +779,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: d87f27d9e068ac4bbcdc4615d4645d88
     GuidInternal: 
-    m_lastTime: -8584040546932252384
+    m_lastTime: -8584040485528753209
     List:
     - name: JumpPad_Bounce
       guid: f2b1c2dd1ff204418aa5e2430facc300

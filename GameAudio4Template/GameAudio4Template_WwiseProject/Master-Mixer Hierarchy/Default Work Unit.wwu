@@ -25,6 +25,8 @@
 										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
 									</PropertyList>
 								</Bus>
+								<Bus Name="Music_Win" ID="{9A4DDD3A-62CE-4174-9048-B5AECA4ADAC7}"/>
+								<Bus Name="Music_Lose" ID="{7D97DF68-28D2-4223-B048-DEED0FB199A9}"/>
 							</ChildrenList>
 							<StateInfo>
 								<StatePropertyList>

@@ -8,6 +8,13 @@
 			</PropertyList>
 			<ChildrenList>
 				<MusicPlaylistContainer Name="Main Menu Music Playlist" ID="{C2A28538-8307-4275-8BEE-5FB75FF1DE19}" ShortID="181944080">
+					<PropertyList>
+						<Property Name="OutputBusVolume" Type="Real64">
+							<ValueList>
+								<Value>-8</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>

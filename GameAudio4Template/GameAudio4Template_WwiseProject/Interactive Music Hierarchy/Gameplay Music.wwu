@@ -13,7 +13,7 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-15</Value>
+								<Value>-12</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -36,88 +36,169 @@
 										</MusicTransition>
 										<MusicTransition Name="Transition" ID="{60EDF53F-3D1F-4BD7-B1BE-BC4268F768C1}">
 											<PropertyList>
-												<Property Name="DestinationContextType" Type="int16" Value="1"/>
-												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
-											</PropertyList>
-											<TransitionInfo>
-												<SourceFadeOut>
-													<MusicFade Name="Source Fade-out" ID="{3A1F72B7-75A7-4D7A-AF57-0F510DB55C2F}">
-														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
-															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
-															<Property Name="FadeType" Type="int16" Value="1"/>
-														</PropertyList>
-													</MusicFade>
-												</SourceFadeOut>
-											</TransitionInfo>
-										</MusicTransition>
-										<MusicTransition Name="Transition" ID="{FD6392AE-940D-4568-804A-E435E3455547}">
-											<PropertyList>
-												<Property Name="DestinationContextType" Type="int16" Value="1"/>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
 												<Property Name="SourceContextType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
 												<Reference Name="SourceContextObject">
-													<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+													<ObjectRef Name="Music_Platform_1" ID="{76BD5A12-0839-4A25-A7D2-50019214E2D7}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{3A1F72B7-75A7-4D7A-AF57-0F510DB55C2F}">
+														<PropertyList>
+															<Property Name="FadeOffset" Type="Real64" Value="0.75"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.75"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{EC618E5B-CC61-4C70-A067-505F36EA5487}">
+														<PropertyList>
+															<Property Name="FadeOffset" Type="Real64" Value="-1.25"/>
+															<Property Name="FadeTime" Type="Real64" Value="1.25"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{FD6392AE-940D-4568-804A-E435E3455547}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="Music_Platform_1" ID="{76BD5A12-0839-4A25-A7D2-50019214E2D7}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 												</Reference>
 											</ReferenceList>
 											<TransitionInfo>
 												<SourceFadeOut>
 													<MusicFade Name="Source Fade-out" ID="{7E10B9F9-4ED6-438F-95DE-B173A6A82E52}">
 														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
-															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+															<Property Name="FadeOffset" Type="Real64" Value="1"/>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
 															<Property Name="FadeType" Type="int16" Value="1"/>
 														</PropertyList>
 													</MusicFade>
 												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{9BCD982B-FE3A-436E-984D-A0996E386CC6}">
+														<PropertyList>
+															<Property Name="FadeOffset" Type="Real64" Value="-0.5"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
 											</TransitionInfo>
 										</MusicTransition>
-										<MusicTransition Name="Transition" ID="{1BC2A1A1-D267-4A09-8A4C-12D004CA3B2A}">
+										<MusicTransition Name="Transition" ID="{20898CBD-22E1-4579-92D0-C1E7A3BD9724}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="Music_Platform_3" ID="{DC3B7C01-8C09-42BE-BAD6-D7687C2A888E}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{E0217780-387A-435E-A4B3-F77D4EF5B606}">
+														<PropertyList>
+															<Property Name="FadeCurve" Type="int16" Value="7"/>
+															<Property Name="FadeOffset" Type="Real64" Value="0.3"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.3"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{59198716-2206-4D65-823A-421748137F73}">
+														<PropertyList>
+															<Property Name="FadeOffset" Type="Real64" Value="-1"/>
+															<Property Name="FadeTime" Type="Real64" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{AFDC7DE5-4515-4C88-BF98-0FB9444205F4}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="Music_Platform_3" ID="{DC3B7C01-8C09-42BE-BAD6-D7687C2A888E}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<SourceFadeOut>
+													<MusicFade Name="Source Fade-out" ID="{BD99DB46-34D0-43C6-9335-B84423D8B47C}">
+														<PropertyList>
+															<Property Name="FadeCurve" Type="int16" Value="6"/>
+															<Property Name="FadeOffset" Type="Real64" Value="0.3"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.3"/>
+															<Property Name="FadeType" Type="int16" Value="1"/>
+														</PropertyList>
+													</MusicFade>
+												</SourceFadeOut>
+												<DestinationFadeIn>
+													<MusicFade Name="Destination Fade-in" ID="{6D8062C3-F434-4324-8F1E-A6744F5271EF}">
+														<PropertyList>
+															<Property Name="FadeOffset" Type="Real64" Value="-0.75"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.75"/>
+														</PropertyList>
+													</MusicFade>
+												</DestinationFadeIn>
+											</TransitionInfo>
+										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{3CBA568E-2BB8-496E-875F-34072034AC22}">
 											<PropertyList>
 												<Property Name="DestinationContextType" Type="int16" Value="1"/>
+												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
 												<Property Name="SourceContextType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="SourceContextObject">
-													<ObjectRef Name="Music_Platform3" ID="{62070B83-2A2A-4A6D-987B-F09C4F38345B}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
-												</Reference>
-											</ReferenceList>
-											<TransitionInfo>
-												<SourceFadeOut>
-													<MusicFade Name="Source Fade-out" ID="{EEDC3880-061A-4EA6-8BA5-A11BD0FB8F0F}">
-														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
-															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
-															<Property Name="FadeType" Type="int16" Value="1"/>
-														</PropertyList>
-													</MusicFade>
-												</SourceFadeOut>
-											</TransitionInfo>
-										</MusicTransition>
-										<MusicTransition Name="Transition" ID="{3CBA568E-2BB8-496E-875F-34072034AC22}">
-											<PropertyList>
-												<Property Name="DestinationContextType" Type="int16" Value="2"/>
-												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
-												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="DestinationContextObject">
-													<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+													<ObjectRef Name="Music_Platform_1" ID="{76BD5A12-0839-4A25-A7D2-50019214E2D7}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 												</Reference>
 											</ReferenceList>
 											<TransitionInfo>
 												<SourceFadeOut>
 													<MusicFade Name="Source Fade-out" ID="{02E34914-79DD-4712-B1F1-3308A48491D6}">
 														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="1"/>
-															<Property Name="FadeTime" Type="Real64" Value="1"/>
+															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
 															<Property Name="FadeType" Type="int16" Value="1"/>
 														</PropertyList>
 													</MusicFade>
@@ -134,6 +215,7 @@
 										</MusicTransition>
 										<MusicTransition Name="Transition" ID="{ED99063B-7DD0-434F-8AC7-8331D76F73D6}">
 											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="1"/>
 												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
@@ -141,15 +223,15 @@
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="SourceContextObject">
-													<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+													<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 												</Reference>
 											</ReferenceList>
 											<TransitionInfo>
 												<SourceFadeOut>
 													<MusicFade Name="Source Fade-out" ID="{44793B7F-9FA7-4E09-B86B-6F2316E46BE2}">
 														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="1"/>
-															<Property Name="FadeTime" Type="Real64" Value="1"/>
+															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
+															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
 															<Property Name="FadeType" Type="int16" Value="1"/>
 														</PropertyList>
 													</MusicFade>
@@ -164,63 +246,21 @@
 												</DestinationFadeIn>
 											</TransitionInfo>
 										</MusicTransition>
-										<MusicTransition Name="Transition" ID="{20898CBD-22E1-4579-92D0-C1E7A3BD9724}">
+										<MusicTransition Name="Transition" ID="{1BC2A1A1-D267-4A09-8A4C-12D004CA3B2A}">
 											<PropertyList>
-												<Property Name="DestinationContextType" Type="int16" Value="2"/>
-												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+												<Property Name="DestinationContextType" Type="int16" Value="1"/>
 												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
 												<Property Name="SourceContextType" Type="int16" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
-												<Reference Name="DestinationContextObject">
-													<ObjectRef Name="Music_Platform3" ID="{62070B83-2A2A-4A6D-987B-F09C4F38345B}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
-												</Reference>
 												<Reference Name="SourceContextObject">
-													<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+													<ObjectRef Name="Music_Platform_3" ID="{DC3B7C01-8C09-42BE-BAD6-D7687C2A888E}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 												</Reference>
 											</ReferenceList>
 											<TransitionInfo>
 												<SourceFadeOut>
-													<MusicFade Name="Source Fade-out" ID="{E0217780-387A-435E-A4B3-F77D4EF5B606}">
-														<PropertyList>
-															<Property Name="FadeCurve" Type="int16" Value="7"/>
-															<Property Name="FadeOffset" Type="Real64" Value="0.4"/>
-															<Property Name="FadeTime" Type="Real64" Value="0.4"/>
-															<Property Name="FadeType" Type="int16" Value="1"/>
-														</PropertyList>
-													</MusicFade>
-												</SourceFadeOut>
-												<DestinationFadeIn>
-													<MusicFade Name="Destination Fade-in" ID="{59198716-2206-4D65-823A-421748137F73}">
-														<PropertyList>
-															<Property Name="FadeCurve" Type="int16" Value="6"/>
-															<Property Name="FadeOffset" Type="Real64" Value="-0.6"/>
-															<Property Name="FadeTime" Type="Real64" Value="0.6"/>
-														</PropertyList>
-													</MusicFade>
-												</DestinationFadeIn>
-											</TransitionInfo>
-										</MusicTransition>
-										<MusicTransition Name="Transition" ID="{AFDC7DE5-4515-4C88-BF98-0FB9444205F4}">
-											<PropertyList>
-												<Property Name="DestinationContextType" Type="int16" Value="2"/>
-												<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
-												<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-												<Property Name="ExitSourceAt" Type="int16" Value="2"/>
-												<Property Name="SourceContextType" Type="int16" Value="2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="DestinationContextObject">
-													<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
-												</Reference>
-												<Reference Name="SourceContextObject">
-													<ObjectRef Name="Music_Platform3" ID="{62070B83-2A2A-4A6D-987B-F09C4F38345B}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
-												</Reference>
-											</ReferenceList>
-											<TransitionInfo>
-												<SourceFadeOut>
-													<MusicFade Name="Source Fade-out" ID="{BD99DB46-34D0-43C6-9335-B84423D8B47C}">
+													<MusicFade Name="Source Fade-out" ID="{EEDC3880-061A-4EA6-8BA5-A11BD0FB8F0F}">
 														<PropertyList>
 															<Property Name="FadeOffset" Type="Real64" Value="0.5"/>
 															<Property Name="FadeTime" Type="Real64" Value="0.5"/>
@@ -228,14 +268,6 @@
 														</PropertyList>
 													</MusicFade>
 												</SourceFadeOut>
-												<DestinationFadeIn>
-													<MusicFade Name="Destination Fade-in" ID="{6D8062C3-F434-4324-8F1E-A6744F5271EF}">
-														<PropertyList>
-															<Property Name="FadeOffset" Type="Real64" Value="-1"/>
-															<Property Name="FadeTime" Type="Real64" Value="1"/>
-														</PropertyList>
-													</MusicFade>
-												</DestinationFadeIn>
 											</TransitionInfo>
 										</MusicTransition>
 									</ChildrenList>
@@ -341,11 +373,72 @@
 																			<Local>
 																				<MusicClip Name="System Burn" ID="{AE89014F-0999-4279-A796-D4E394F0E4FD}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="158053.583333333"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="6240.78691283727"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="10756.6933688371"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1569.5973119899"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="938.989762355965"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-6240.78691283727"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="System Burn" ID="{40AD58A9-DA8C-44AA-8A25-3E289F87A7B7}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{7C4CB7C1-DFDB-4426-8EE9-2E31CC33289D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>6.24079</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>10.75669</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{C6F41991-4EE8-474F-8D6B-EEC062CF98BE}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>6.24079</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>10.75669</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{9DA2DF86-03A6-45B0-90E1-1E9F0ACBE544}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>6.24079</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>10.75669</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
 																				</MusicClip>
 																			</Local>
 																		</Reference>
@@ -364,7 +457,7 @@
 												<Local>
 													<MusicCue Name="Entry Cue" ID="{236E9902-8F6A-4A20-B5F2-B9B5CB6806C3}">
 														<PropertyList>
-															<Property Name="TimeMs" Type="Real64" Value="110.478458436014"/>
+															<Property Name="TimeMs" Type="Real64" Value="579.813932414179"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -374,7 +467,7 @@
 													<MusicCue Name="Exit Cue" ID="{3A68BC84-327A-4E3A-8E7A-1839773C4C70}">
 														<PropertyList>
 															<Property Name="CueType" Type="int16" Value="1"/>
-															<Property Name="TimeMs" Type="Real64" Value="11365.7002007931"/>
+															<Property Name="TimeMs" Type="Real64" Value="3983.09612675268"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -385,6 +478,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" ShortID="962040417">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>2</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
@@ -483,11 +583,72 @@
 																			<Local>
 																				<MusicClip Name="System Burn" ID="{FCBECF18-076F-4DEA-89BE-2EB7720A81E5}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="158053.583333333"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="15595.869860375"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="23084.0408764307"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1872.28911072346"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2167.54361201141"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-15595.869860375"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="System Burn" ID="{ACEECF18-8D2B-4784-A489-0761DB99A4BC}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{DC9CF745-E83A-43AF-8780-42BB250EEA15}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>15.59587</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>23.08404</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{4C687BED-3C59-4711-ABC5-3C2D29D55A71}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>15.59587</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>23.08404</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{744AA83C-28C4-45BA-BEF7-4E3077882865}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>15.59587</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>23.08404</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
 																				</MusicClip>
 																			</Local>
 																		</Reference>
@@ -506,7 +667,7 @@
 												<Local>
 													<MusicCue Name="Entry Cue" ID="{231FED44-3422-4B0C-A273-797CCAF58428}">
 														<PropertyList>
-															<Property Name="TimeMs" Type="Real64" Value="12503.4074155872"/>
+															<Property Name="TimeMs" Type="Real64" Value="700.330719109768"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -516,7 +677,7 @@
 													<MusicCue Name="Exit Cue" ID="{7BDD663E-83FA-4D0C-B998-BD408AA90A4D}">
 														<PropertyList>
 															<Property Name="CueType" Type="int16" Value="1"/>
-															<Property Name="TimeMs" Type="Real64" Value="24855.7078841627"/>
+															<Property Name="TimeMs" Type="Real64" Value="6884.22139747818"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -527,6 +688,13 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 						<MusicPlaylistContainer Name="Music_Platform_3" ID="{DC3B7C01-8C09-42BE-BAD6-D7687C2A888E}" ShortID="299880381">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
@@ -625,11 +793,72 @@
 																			<Local>
 																				<MusicClip Name="System Burn" ID="{E2FBEBCD-9EFF-4230-9408-8535F41C0C61}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="158053.583333333"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="BeginTrimOffset" Type="Real64" Value="94603.7942546351"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="113961.086030121"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="4841.15883714208"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2834.78700763151"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-94603.7942546351"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="System Burn" ID="{ECA38248-CA3A-49BC-ACAD-F782A49A49E2}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{52690E34-F10A-4F4C-ABF8-6F42AA1D9682}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>94.60379</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>113.96109</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{48A77AAA-CCC0-4BBC-ACC0-FADBF17BC9F1}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>94.60379</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>113.96109</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{9002305F-4B2B-4A15-A18E-6D70EA77FD3D}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>94.60379</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>113.96109</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
 																				</MusicClip>
 																			</Local>
 																		</Reference>
@@ -648,7 +877,7 @@
 												<Local>
 													<MusicCue Name="Entry Cue" ID="{35157BC1-3114-47B9-A680-493DB3EB0397}">
 														<PropertyList>
-															<Property Name="TimeMs" Type="Real64" Value="94604.6928405888"/>
+															<Property Name="TimeMs" Type="Real64" Value="1546.2430199453"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -658,7 +887,7 @@
 													<MusicCue Name="Exit Cue" ID="{F8CD96DC-8D1B-458D-96DD-23EB6CC25CAC}">
 														<PropertyList>
 															<Property Name="CueType" Type="int16" Value="1"/>
-															<Property Name="TimeMs" Type="Real64" Value="116411.761062129"/>
+															<Property Name="TimeMs" Type="Real64" Value="18588.2756974432"/>
 														</PropertyList>
 													</MusicCue>
 												</Local>
@@ -681,7 +910,7 @@
 									<MultiSwitchEntry Name="" ID="{087C2C7C-F700-4D39-B1CB-C4A9910A1159}">
 										<ReferenceList>
 											<Reference Name="AudioNode">
-												<ObjectRef Name="Music_Platform3" ID="{62070B83-2A2A-4A6D-987B-F09C4F38345B}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												<ObjectRef Name="Music_Platform_3" ID="{DC3B7C01-8C09-42BE-BAD6-D7687C2A888E}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 											</Reference>
 										</ReferenceList>
 										<ObjectLists>
@@ -697,6 +926,11 @@
 							<Reference>
 								<Local>
 									<MultiSwitchEntry Name="" ID="{189CAE87-7AC6-45AB-B88C-D9D718F88D34}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="Music_Platform_1" ID="{76BD5A12-0839-4A25-A7D2-50019214E2D7}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+											</Reference>
+										</ReferenceList>
 										<ObjectLists>
 											<ObjectList Name="EntryPath">
 												<Reference>
@@ -712,7 +946,7 @@
 									<MultiSwitchEntry Name="" ID="{D9E90E0F-B51B-4CEA-B9EE-9EE69B86D68E}">
 										<ReferenceList>
 											<Reference Name="AudioNode">
-												<ObjectRef Name="Music_Platform2" ID="{0FE11E31-6126-4918-9A6B-1667AA499E02}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
+												<ObjectRef Name="Music_Platform_2" ID="{1809BBBE-157E-4FF8-9335-C5E9B6B38F90}" WorkUnitID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}"/>
 											</Reference>
 										</ReferenceList>
 										<ObjectLists>

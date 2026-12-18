@@ -13,7 +13,7 @@
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{57E9A982-6F8C-4DBE-A8C7-6FBF45819E43}"/>
 						</Reference>
 						<Reference Name="OutputBus">
-							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
+							<ObjectRef Name="Music_Win" ID="{9A4DDD3A-62CE-4174-9048-B5AECA4ADAC7}" WorkUnitID="{5531F016-FC77-403B-B001-98FE273D40FD}"/>
 						</Reference>
 						<Reference Name="PlaylistRoot">
 							<Custom>
