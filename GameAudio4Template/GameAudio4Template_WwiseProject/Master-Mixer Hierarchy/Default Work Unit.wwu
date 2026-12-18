@@ -143,12 +143,14 @@
 								<Bus Name="Paintball_Impact" ID="{89D88F18-F1A2-4A06-99AD-A04411078BA2}">
 									<PropertyList>
 										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+										<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>-10</Value>
+												<Value>-7</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
+									<ReferenceList/>
 								</Bus>
 								<Bus Name="SFX_MovingPlatform" ID="{B1A27F60-10DF-497E-8CE3-7D913D1EE2B0}">
 									<PropertyList>
@@ -158,7 +160,9 @@
 								<Bus Name="SFX_Collectible" ID="{DF6BC3AF-C0CA-41E5-BD85-4F9CCDC7B0C6}">
 									<PropertyList>
 										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+										<Property Name="UseGameAuxSends" Type="bool" Value="True"/>
 									</PropertyList>
+									<ReferenceList/>
 								</Bus>
 							</ChildrenList>
 							<StateInfo>
@@ -199,7 +203,7 @@
 								</Property>
 							</PropertyList>
 						</Bus>
-						<AuxBus Name="Reverb_Room" ID="{BC6A631A-876E-4086-9F30-8D3BE75730A9}">
+						<AuxBus Name="Reverb_Room_Large" ID="{BC6A631A-876E-4086-9F30-8D3BE75730A9}">
 							<ObjectLists>
 								<ObjectList Name="Effects">
 									<Reference>
@@ -207,7 +211,24 @@
 											<EffectSlot Name="" ID="{D1B9AB68-D7C9-4FB1-B3E6-D93A8A0ADEE3}" ShortID="105955010">
 												<ReferenceList>
 													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
-														<ObjectRef Name="Holy" ID="{CC7B8638-C670-4AD5-B3FB-331EA81037F6}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+														<ObjectRef Name="Room_Large" ID="{AD8EFAFC-7121-4D5F-BE4D-B13FBD6CEBAE}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</AuxBus>
+						<AuxBus Name="Reverb_Room_Small" ID="{8392E028-9CD3-4D57-A7BD-24433C498F87}">
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{2D475EA4-9289-44BD-BFC7-68179A3E3A9F}" ShortID="1047376755">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+														<ObjectRef Name="Room_Small" ID="{577F1466-A63B-47F7-98BD-C56E433F8B5D}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
 													</Reference>
 												</ReferenceList>
 											</EffectSlot>

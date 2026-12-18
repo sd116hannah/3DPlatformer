@@ -10,17 +10,25 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{5F57EBE4-EABF-B5F7-B854-2E98A247813A}",
+    "Hash": "{74B070C6-0ACD-4833-7D77-1A509C347E0B}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
      "ShareSets": [
       {
-       "Id": "3164629247",
-       "Name": "Holy",
-       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Cathedrals\\Holy",
-       "GUID": "{CC7B8638-C670-4AD5-B3FB-331EA81037F6}",
+       "Id": "602546716",
+       "Name": "Room_Large",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Large",
+       "GUID": "{AD8EFAFC-7121-4D5F-BE4D-B13FBD6CEBAE}",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      },
+      {
+       "Id": "2995775460",
+       "Name": "Room_Small",
+       "ObjectPath": "\\Effects\\Factory Effects\\RoomVerb\\Rooms\\Room_Small",
+       "GUID": "{577F1466-A63B-47F7-98BD-C56E433F8B5D}",
        "LibName": "Wwise RoomVerb",
        "LibId": "7733251"
       }
@@ -144,14 +152,27 @@
     ],
     "AuxBusses": [
      {
-      "Id": "3258416929",
-      "Name": "Reverb_Room",
-      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverb_Room",
+      "Id": "1699010785",
+      "Name": "Reverb_Room_Large",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverb_Room_Large",
       "GUID": "{BC6A631A-876E-4086-9F30-8D3BE75730A9}",
       "PluginRefs": {
        "ShareSets": [
         {
-         "Id": "3164629247"
+         "Id": "602546716"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3477108777",
+      "Name": "Reverb_Room_Small",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Reverb_Room_Small",
+      "GUID": "{8392E028-9CD3-4D57-A7BD-24433C498F87}",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2995775460"
         }
        ]
       }
@@ -305,6 +326,6 @@
     ]
    }
   ],
-  "FileHash": "{E56A3EEF-9EA3-9ED7-E7C9-9932548AE05E}"
+  "FileHash": "{902CC76F-9A01-B452-8E04-9D1E843439C8}"
  }
 }

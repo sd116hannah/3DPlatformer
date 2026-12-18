@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0bf67f06d307fdf4ba5a6e95aedbd56a, type: 3}
   m_Name: BC6A631A-876E-4086-9F30-8D3BE75730A9
   m_EditorClassIdentifier: 
-  objectName: Reverb_Room
-  id: 3258416929
+  objectName: Reverb_Room_Large
+  id: 1699010785
   guid: BC6A631A-876E-4086-9F30-8D3BE75730A9

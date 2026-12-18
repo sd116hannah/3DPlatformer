@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{DA65D66C-E74C-9442-3BE0-EEBB84B89524}",
+    "Hash": "{4C976BC8-0EFD-512E-CE48-AC060E080257}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -653,6 +653,6 @@
     ]
    }
   ],
-  "FileHash": "{24996E5A-DF99-6034-5569-67DB3200BB5C}"
+  "FileHash": "{0FEEAED6-8EDC-8B04-428B-BFD073DE7F66}"
  }
 }

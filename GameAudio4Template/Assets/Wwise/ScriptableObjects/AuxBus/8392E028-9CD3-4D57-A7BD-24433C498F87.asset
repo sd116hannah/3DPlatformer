@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0bf67f06d307fdf4ba5a6e95aedbd56a, type: 3}
+  m_Name: 8392E028-9CD3-4D57-A7BD-24433C498F87
+  m_EditorClassIdentifier: 
+  objectName: Reverb_Room_Small
+  id: 3477108777
+  guid: 8392E028-9CD3-4D57-A7BD-24433C498F87

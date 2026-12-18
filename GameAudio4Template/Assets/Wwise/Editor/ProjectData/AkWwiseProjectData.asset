@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 16f0315577fc3b40b00198fe273d40fd
     GuidInternal: 
-    m_lastTime: -8584040392157494819
+    m_lastTime: -8584040370588993111
     List:
     - name: Ambience
       guid: 1d9f6902a2b8474e9ff56aa7c50d6507
@@ -188,9 +188,9 @@ MonoBehaviour:
         ObjectType: 2
         guid: 188fd889a2f1064a99ada04411078ba2
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\SFX\Paintball_Impact
-    - name: Reverb_Room
+    - name: Reverb_Room_Large
       guid: 1a636abc6e8786409f308d3be75730a9
-      id: 3258416929
+      id: 1699010785
       PathAndIcons:
       - ElementName: Master-Mixer Hierarchy
         ObjectType: 5
@@ -201,10 +201,27 @@ MonoBehaviour:
       - ElementName: Master Audio Bus
         ObjectType: 2
         guid: d8a41415a61d2a41a17e75ca0c2149f3
-      - ElementName: Reverb_Room
+      - ElementName: Reverb_Room_Large
         ObjectType: 1
         guid: 1a636abc6e8786409f308d3be75730a9
-      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Reverb_Room
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Reverb_Room_Large
+    - name: Reverb_Room_Small
+      guid: 28e09283d39c574da7bd24433c498f87
+      id: 3477108777
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 16f0315577fc3b40b00198fe273d40fd
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Reverb_Room_Small
+        ObjectType: 1
+        guid: 28e09283d39c574da7bd24433c498f87
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Reverb_Room_Small
     - name: SFX
       guid: c5a856c5f75c3a48bdf133038fde4ca5
       id: 393239870
@@ -1314,7 +1331,7 @@ MonoBehaviour:
     m_lastTime: -8584046437822760604
     List: []
   ExpandedFileSystemItemIds: 
-  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f0000001200000013000000140000001700000018000000190000001a0000001b0000001c0000001e0000001f0000002000000021000000220000002300000024000000250000002600000028000000290000002a0000002b0000002c0000002e00000033000000350000005a00000015010000160100001701000026010000270100002801000096670300a9750300
+  ExpandedWaapiItemIds: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000d0000000f0000001200000013000000140000001700000018000000190000001a0000001b0000001c0000001e0000001f0000002000000021000000220000002300000024000000250000002600000028000000290000002a0000002b0000002c0000002e0000003300000035000000360000005a00000015010000160100001701000026010000270100002801000096670300a9750300
   AutoSyncSelection: 0
   autoPopulateEnabled: 1
   currentDataSource: 0

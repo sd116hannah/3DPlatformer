@@ -131,7 +131,8 @@ namespace AK
 
     namespace AUX_BUSSES
     {
-        static const AkUniqueID REVERB_ROOM = 3258416929U;
+        static const AkUniqueID REVERB_ROOM_LARGE = 1699010785U;
+        static const AkUniqueID REVERB_ROOM_SMALL = 3477108777U;
     } // namespace AUX_BUSSES
 
     namespace AUDIO_DEVICES
