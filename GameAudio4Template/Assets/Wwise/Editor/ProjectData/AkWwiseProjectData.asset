@@ -38,7 +38,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 16f0315577fc3b40b00198fe273d40fd
     GuidInternal: 
-    m_lastTime: -8584040427333331324
+    m_lastTime: -8584040409341966034
     List:
     - name: Ambience
       guid: 1d9f6902a2b8474e9ff56aa7c50d6507
@@ -878,7 +878,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Cool Tideway Game
     guid: c823b7302fcc4649a224570a44b0ef39
     GuidInternal: 
-    m_lastTime: -8584040426522878536
+    m_lastTime: -8584040418016330401
     List:
     - name: PauseMenu
       guid: 189eafa0a9c5574caa934a1a2cb81e94
@@ -894,6 +894,20 @@ MonoBehaviour:
         ObjectType: 13
         guid: 189eafa0a9c5574caa934a1a2cb81e94
       Path: Game Parameters\Cool Tideway Game\PauseMenu
+    - name: PlayerScore
+      guid: 24232956f32a0d4baecc3ce67e0f104a
+      id: 5005252
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Cool Tideway Game
+        ObjectType: 12
+        guid: c823b7302fcc4649a224570a44b0ef39
+      - ElementName: PlayerScore
+        ObjectType: 13
+        guid: 24232956f32a0d4baecc3ce67e0f104a
+      Path: Game Parameters\Cool Tideway Game\PlayerScore
     - name: PlayerSpeed
       guid: b4eccd2ad3169c4c817fcae04dfbb3ca
       id: 1493153371
@@ -908,20 +922,6 @@ MonoBehaviour:
         ObjectType: 13
         guid: b4eccd2ad3169c4c817fcae04dfbb3ca
       Path: Game Parameters\Cool Tideway Game\PlayerSpeed
-    - name: Score
-      guid: 24232956f32a0d4baecc3ce67e0f104a
-      id: 2398231425
-      PathAndIcons:
-      - ElementName: Game Parameters
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Cool Tideway Game
-        ObjectType: 12
-        guid: c823b7302fcc4649a224570a44b0ef39
-      - ElementName: Score
-        ObjectType: 13
-        guid: 24232956f32a0d4baecc3ce67e0f104a
-      Path: Game Parameters\Cool Tideway Game\Score
   - PhysicalPath: Game Parameters\Default Work Unit.wwu
     PathAndIcons:
     - ElementName: Game Parameters
@@ -933,7 +933,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: e0db7c5ce3c91346813b6ebf8e9f8768
     GuidInternal: 
-    m_lastTime: -8584042114412423605
+    m_lastTime: -8584040412185086686
     List:
     - name: JumpPadCounter
       guid: c09415bb21e3ce43ac8f133e124c707b
@@ -949,20 +949,6 @@ MonoBehaviour:
         ObjectType: 13
         guid: c09415bb21e3ce43ac8f133e124c707b
       Path: Game Parameters\Default Work Unit\JumpPadCounter
-    - name: Wind_Intensity
-      guid: 9b8af04151fc7e49a6610a4dea54a60a
-      id: 855296609
-      PathAndIcons:
-      - ElementName: Game Parameters
-        ObjectType: 5
-        guid: 00000000000000000000000000000000
-      - ElementName: Default Work Unit
-        ObjectType: 12
-        guid: e0db7c5ce3c91346813b6ebf8e9f8768
-      - ElementName: Wind_Intensity
-        ObjectType: 13
-        guid: 9b8af04151fc7e49a6610a4dea54a60a
-      Path: Game Parameters\Default Work Unit\Wind_Intensity
   StateWwu:
   - PhysicalPath: States\Cool Tideway Game.wwu
     PathAndIcons:

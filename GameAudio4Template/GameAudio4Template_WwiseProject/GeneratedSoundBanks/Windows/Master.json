@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{7C47FEBE-9BB7-4E64-9A9C-92A55DEE212A}",
     "Language": "SFX",
-    "Hash": "{8553E01A-5B0B-8824-D7AB-5436FD903CE3}",
+    "Hash": "{DA65D66C-E74C-9442-3BE0-EEBB84B89524}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Master",
     "ShortName": "Master",
     "Path": "Master.bnk",
@@ -617,10 +617,10 @@
     ],
     "GameParameters": [
      {
-      "Id": "855296609",
-      "Name": "Wind_Intensity",
-      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Wind_Intensity",
-      "GUID": "{41F08A9B-FC51-497E-A661-0A4DEA54A60A}"
+      "Id": "5005252",
+      "Name": "PlayerScore",
+      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\PlayerScore",
+      "GUID": "{56292324-2AF3-4B0D-AECC-3CE67E0F104A}"
      }
     ],
     "SwitchGroups": [
@@ -653,6 +653,6 @@
     ]
    }
   ],
-  "FileHash": "{80EB56BA-FE01-7521-A706-F1C6DA3C4283}"
+  "FileHash": "{24996E5A-DF99-6034-5569-67DB3200BB5C}"
  }
 }

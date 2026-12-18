@@ -40,7 +40,7 @@ State	ID	Name	State Group			Notes
 	922016958	Wind_High	Wind			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
-	855296609	Wind_Intensity			\Default Work Unit\Wind_Intensity	
+	5005252	PlayerScore			\Cool Tideway Game\PlayerScore	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	24894599	TargetHit_01	C:\Users\Hannah\Documents\3DPlatformer\GameAudio4Template\GameAudio4Template_WwiseProject\.cache\3A\{3A9D8E65-64A6-B140-2D0F-450B6DE54249}.wem		\Actor-Mixer Hierarchy\Cool Tideway Game\Target Hit\TargetHit_01		80176

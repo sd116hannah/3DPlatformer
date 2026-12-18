@@ -7212,7 +7212,7 @@ MonoBehaviour:
   Wind_Intensity:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: d608378bf1c38664ba13c30515c62c42, type: 2}
+    WwiseObjectReference: {fileID: 0}
 --- !u!65 &534909073
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11901,7 +11901,7 @@ MonoBehaviour:
   Wind_Intensity:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: d608378bf1c38664ba13c30515c62c42, type: 2}
+    WwiseObjectReference: {fileID: 0}
 --- !u!1 &1489494391
 GameObject:
   m_ObjectHideFlags: 0
@@ -15225,7 +15225,7 @@ MonoBehaviour:
   Wind_Intensity:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: d608378bf1c38664ba13c30515c62c42, type: 2}
+    WwiseObjectReference: {fileID: 0}
 --- !u!1 &2111297302
 GameObject:
   m_ObjectHideFlags: 0

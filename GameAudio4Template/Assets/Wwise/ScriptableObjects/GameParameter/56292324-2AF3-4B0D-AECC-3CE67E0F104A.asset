@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6f0799d21b7d2f4b97b09cf496ef810, type: 3}
   m_Name: 56292324-2AF3-4B0D-AECC-3CE67E0F104A
   m_EditorClassIdentifier: 
-  objectName: Score
-  id: 2398231425
+  objectName: PlayerScore
+  id: 5005252
   guid: 56292324-2AF3-4B0D-AECC-3CE67E0F104A

@@ -25,8 +25,16 @@
 										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
 									</PropertyList>
 								</Bus>
-								<Bus Name="Music_Win" ID="{9A4DDD3A-62CE-4174-9048-B5AECA4ADAC7}"/>
-								<Bus Name="Music_Lose" ID="{7D97DF68-28D2-4223-B048-DEED0FB199A9}"/>
+								<Bus Name="Music_Win" ID="{9A4DDD3A-62CE-4174-9048-B5AECA4ADAC7}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
+								<Bus Name="Music_Lose" ID="{7D97DF68-28D2-4223-B048-DEED0FB199A9}">
+									<PropertyList>
+										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+									</PropertyList>
+								</Bus>
 							</ChildrenList>
 							<StateInfo>
 								<StatePropertyList>
@@ -91,6 +99,11 @@
 								<Bus Name="Paintball_Impact" ID="{89D88F18-F1A2-4A06-99AD-A04411078BA2}">
 									<PropertyList>
 										<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-10</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 								</Bus>
 								<Bus Name="SFX_MovingPlatform" ID="{B1A27F60-10DF-497E-8CE3-7D913D1EE2B0}">
@@ -127,7 +140,7 @@
 								<Property Name="MaxDuckVolume" Type="Real64" Value="-5"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-12</Value>
+										<Value>-6</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -135,6 +148,11 @@
 						<Bus Name="UI" ID="{ED7174AA-F4B8-4651-B4E6-57D0AF5694C7}">
 							<PropertyList>
 								<Property Name="MaxDuckVolume" Type="Real64" Value="0"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 						</Bus>
 						<AuxBus Name="Reverb_Room" ID="{BC6A631A-876E-4086-9F30-8D3BE75730A9}">

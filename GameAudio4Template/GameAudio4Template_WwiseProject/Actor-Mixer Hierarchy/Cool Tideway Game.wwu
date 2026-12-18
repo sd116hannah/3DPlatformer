@@ -216,7 +216,7 @@
 														</PropertyList>
 														<ReferenceList>
 															<Reference Name="ControlInput">
-																<ObjectRef Name="Wind_Intensity" ID="{41F08A9B-FC51-497E-A661-0A4DEA54A60A}" WorkUnitID="{5C7CDBE0-C9E3-4613-813B-6EBF8E9F8768}"/>
+																<ObjectRef Name="PlayerScore" ID="{56292324-2AF3-4B0D-AECC-3CE67E0F104A}" WorkUnitID="{30B723C8-CC2F-4946-A224-570A44B0EF39}"/>
 															</Reference>
 															<Reference Name="Curve">
 																<Custom>
@@ -226,13 +226,13 @@
 																		</PropertyList>
 																		<PointList>
 																			<Point>
-																				<XPos>1</XPos>
-																				<YPos>-2000</YPos>
+																				<XPos>0</XPos>
+																				<YPos>-2900</YPos>
 																				<Flags>5</Flags>
 																			</Point>
 																			<Point>
-																				<XPos>20</XPos>
-																				<YPos>378</YPos>
+																				<XPos>15</XPos>
+																				<YPos>1378</YPos>
 																				<Flags>37</Flags>
 																			</Point>
 																		</PointList>
@@ -248,12 +248,6 @@
 									<BlendTrackAssocList>
 										<BlendTrackAssoc>
 											<ItemRef Name="Wind_Low" ID="{40C5BBA1-7396-471A-A280-F9655062C43B}"/>
-											<CrossfadingInfo>
-												<LeftEdgePos>0</LeftEdgePos>
-												<LeftFadingMode>Automatic</LeftFadingMode>
-												<RightEdgePos>0</RightEdgePos>
-												<RightFadingMode>Automatic</RightFadingMode>
-											</CrossfadingInfo>
 										</BlendTrackAssoc>
 										<BlendTrackAssoc>
 											<ItemRef Name="Wind_Med" ID="{E23F3E29-3208-47AF-96F4-69BFA441232D}"/>

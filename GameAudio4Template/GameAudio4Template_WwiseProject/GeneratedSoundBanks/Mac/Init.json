@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{BC2BA28B-E441-B15F-5EFD-51BAC91713C9}",
+    "Hash": "{61513C6E-C8A6-D5F2-9D81-3D86F983BD28}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -159,22 +159,16 @@
     ],
     "GameParameters": [
      {
-      "Id": "855296609",
-      "Name": "Wind_Intensity",
-      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Wind_Intensity",
-      "GUID": "{41F08A9B-FC51-497E-A661-0A4DEA54A60A}"
+      "Id": "5005252",
+      "Name": "PlayerScore",
+      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\PlayerScore",
+      "GUID": "{56292324-2AF3-4B0D-AECC-3CE67E0F104A}"
      },
      {
       "Id": "1493153371",
       "Name": "PlayerSpeed",
       "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\PlayerSpeed",
       "GUID": "{2ACDECB4-16D3-4C9C-817F-CAE04DFBB3CA}"
-     },
-     {
-      "Id": "2398231425",
-      "Name": "Score",
-      "ObjectPath": "\\Game Parameters\\Cool Tideway Game\\Score",
-      "GUID": "{56292324-2AF3-4B0D-AECC-3CE67E0F104A}"
      },
      {
       "Id": "3254916944",
@@ -311,6 +305,6 @@
     ]
    }
   ],
-  "FileHash": "{29FCC4C2-9820-FCB3-8ED8-42CA3D5B65C9}"
+  "FileHash": "{171B4E1A-075F-50B3-A5E7-E181FBFF5E0E}"
  }
 }

@@ -7,9 +7,6 @@ public class PlatformAudio : MonoBehaviour
     public AK.Wwise.Event musicEvent;
     public AK.Wwise.Event windEvent;
 
-    public float WindSpeed;
-    public AK.Wwise.RTPC Wind_Intensity;
-
     private static bool _started = false;
 
     private void Awake()
@@ -22,9 +19,6 @@ public class PlatformAudio : MonoBehaviour
         if (collider.gameObject.tag == "Player")
         {
             musicSwitch.SetValue(collider.gameObject);
-
-            windState.SetValue();
-            Wind_Intensity.SetGlobalValue(WindSpeed);
 
             if (!_started)
             {
