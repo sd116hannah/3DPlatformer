@@ -573,7 +573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b8df1af1c7f11647b690e8a8142ee0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 2
+  moveSpeed: 3
   jumpForce: 2
   spawnYawOffset: 90
   mouseSensitivity: 2
@@ -581,7 +581,7 @@ MonoBehaviour:
   PlayerSpeed:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
+    WwiseObjectReference: {fileID: 11400000, guid: 826bb75aa9f248543b1596ec6ea443e1, type: 2}
 --- !u!54 &203151301
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -7208,11 +7208,6 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 39048ce7475f3ea408681195863e859b, type: 2}
-  WindSpeed: 1
-  Wind_Intensity:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
 --- !u!65 &534909073
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11897,11 +11892,6 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 39048ce7475f3ea408681195863e859b, type: 2}
-  WindSpeed: 20
-  Wind_Intensity:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
 --- !u!1 &1489494391
 GameObject:
   m_ObjectHideFlags: 0
@@ -15221,11 +15211,6 @@ MonoBehaviour:
     idInternal: 0
     valueGuidInternal: 
     WwiseObjectReference: {fileID: 11400000, guid: 39048ce7475f3ea408681195863e859b, type: 2}
-  WindSpeed: 10
-  Wind_Intensity:
-    idInternal: 0
-    valueGuidInternal: 
-    WwiseObjectReference: {fileID: 0}
 --- !u!1 &2111297302
 GameObject:
   m_ObjectHideFlags: 0

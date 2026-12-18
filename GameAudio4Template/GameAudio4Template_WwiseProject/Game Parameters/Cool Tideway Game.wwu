@@ -6,7 +6,10 @@
 				<GameParameter Name="PlayerSpeed" ID="{2ACDECB4-16D3-4C9C-817F-CAE04DFBB3CA}">
 					<PropertyList>
 						<Property Name="InitialValue" Type="Real64" Value="0"/>
-						<Property Name="Max" Type="Real64" Value="5"/>
+						<Property Name="Max" Type="Real64" Value="3"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="1"/>
+						<Property Name="SlewRateUp" Type="Real64" Value="1"/>
 					</PropertyList>
 				</GameParameter>
 				<GameParameter Name="PlayerScore" ID="{56292324-2AF3-4B0D-AECC-3CE67E0F104A}">

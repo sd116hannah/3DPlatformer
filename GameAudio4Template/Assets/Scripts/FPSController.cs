@@ -70,7 +70,9 @@ public class FPSController : MonoBehaviour
 
         _rb.linearVelocity = targetVelocity;
 
-        PlayerSpeed.SetValue(gameObject, _rb.linearVelocity.magnitude);
+        // move speed only, wasd
+        Vector3 moveVelocity = new Vector3(_rb.linearVelocity.x, 0f, _rb.linearVelocity.z);
+        PlayerSpeed.SetGlobalValue(moveVelocity.magnitude);
     }
 
     private void OnCollisionStay(Collision collision)
