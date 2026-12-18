@@ -21,7 +21,7 @@ public class PlayerDamage : MonoBehaviour, IHittable
             turretHealth.TakeDamage(paintballDamageToPlayer);
         }
 
-        AudioManager.Instance.PlayOneShotSound("BulletHit", gameObject);
+        // AudioManager.Instance.PlayOneShotSound("BulletHit", gameObject);
     }
 
     private void Die()

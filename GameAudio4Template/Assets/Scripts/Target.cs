@@ -97,7 +97,7 @@ public abstract class Target : MonoBehaviour, IHittable
     protected virtual void OnHit(Color paintColor, Vector3 hitPoint)
     {
         Flash(paintColor); 
-        AudioManager.Instance.PlayOneShotSound("BulletHit", gameObject);
+        // AudioManager.Instance.PlayOneShotSound("BulletHit", gameObject);
     }
 
     protected void Flash(Color colour)
