@@ -9,6 +9,7 @@
 				<WorkUnit Name="Main Menu Music" ID="{6E2DF9EB-56AD-4A69-B16A-8994413BF4D1}" PersistMode="Reference"/>
 				<WorkUnit Name="Gameplay Music" ID="{65DDBD94-FA0C-413E-907A-DFB8C020B757}" PersistMode="Reference"/>
 				<WorkUnit Name="Win Music" ID="{98708E9C-FB7D-46A6-9BA2-82103E8128FE}" PersistMode="Reference"/>
+				<WorkUnit Name="Lose Music" ID="{4CEE6E34-2993-4859-ACDA-A5FD7B8378EF}" PersistMode="Reference"/>
 			</ChildrenList>
 		</WorkUnit>
 	</InteractiveMusic>
